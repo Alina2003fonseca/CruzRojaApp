@@ -1,7 +1,5 @@
 # CruzRojaApp
-## 🔗 Enlace al proyecto en FlutterFlow
 
-https://app.flutterflow.io/project/cruz-roja-app-ohbdyq?tab=pageSelector&page=HomePage
 
 ## 👩‍💻 Integrantes del grupo
 
