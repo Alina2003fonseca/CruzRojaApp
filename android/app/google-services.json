@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16299446730",
+    "project_id": "cruzroja-4b017",
+    "storage_bucket": "cruzroja-4b017.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16299446730:android:2fc391f01ff0e373b33f33",
+        "android_client_info": {
+          "package_name": "com.ufidelitas.gestortareas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7Hp-DKH9NLQQ1Qw2wOpiDQSQmjNU6Ge4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

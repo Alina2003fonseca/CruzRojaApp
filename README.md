@@ -1,10 +1,7 @@
-# CruzRojaApp
+# Cruz Roja
 
+A new Flutter project.
 
-## 👩‍💻 Integrantes del grupo
+## Getting Started
 
-- Alina Fonseca Martínez  
-- Sebastián Camacho Arias  
-- Manfred Cubero Acuña  
-- Aarón García Basabe  
-- Kevin Andrés Zamora Espinoza
+FlutterFlow projects are built to run on the Flutter _stable_ release.
