@@ -49,7 +49,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Manual de Protocolo',
+            FFLocalizations.of(context).getText(
+              'g1cx0d1o' /* Manual de Protocolo */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -181,7 +183,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Activación de la emergencia',
+                                            FFLocalizations.of(context).getText(
+                                              'x5qhdjxq' /* Activación de la emergencia */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -215,11 +219,22 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaProtocoloActivacionWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -293,7 +308,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Roles y responsabilidades',
+                                            FFLocalizations.of(context).getText(
+                                              'ag9liv1s' /* Roles y responsabilidades */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -327,11 +344,21 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaProtocoloRolesWidget.routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -405,7 +432,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Rutas y salidas de evacuación',
+                                            FFLocalizations.of(context).getText(
+                                              'yf5b6jhq' /* Rutas y salidas de evacuación */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -439,11 +468,22 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaProtocoloEvacuacionWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -517,7 +557,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Procedimiento durante la evacuación',
+                                            FFLocalizations.of(context).getText(
+                                              'zlbnu91v' /* Procedimiento durante la evacu... */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -551,11 +593,22 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaProtocoloProcedimientoWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -629,7 +682,9 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Extintores',
+                                            FFLocalizations.of(context).getText(
+                                              'einsmftq' /* Extintores */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -670,7 +725,8 @@ class _ManualProtocoloWidgetState extends State<ManualProtocoloWidget> {
                                   highlightColor: Colors.transparent,
                                   onTap: () async {
                                     context.pushNamed(
-                                        PanelAdminUsuariosWidget.routeName);
+                                        PaginaProtocoloExtintoresWidget
+                                            .routeName);
                                   },
                                   child: Icon(
                                     Icons.chevron_right_rounded,

@@ -94,7 +94,7 @@ class _PaginaProtocoloActivacionWidgetState
               size: 30.0,
             ),
             onPressed: () async {
-              context.pushNamed(ProtocoloPageWidget.routeName);
+              context.pushNamed(ManualProtocoloWidget.routeName);
             },
           ),
           title: Align(
@@ -129,7 +129,9 @@ class _PaginaProtocoloActivacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Activacion de la emergencia',
+                          FFLocalizations.of(context).getText(
+                            'pl2ax115' /* Activacion de la emergencia */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaProtocoloActivacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'El protocolo de activación de la emergencia es una guía crucial para actuar de manera rápida y segura. El objetivo principal es garantizar que la ayuda profesional llegue lo antes posible, mientras se protege a la víctima y a uno mismo.\n\nEste protocolo se puede resumir en 3 sencillos pasos, conocidos como P.A.S.O. o P.A.S.E.:\n\nProteger\n\nAvisar\n\nSocorrer\n\nPaso 1: P - Proteger\nAntes de ayudar, debes proteger la escena para evitar que ocurran más accidentes. Es el primer paso y el más importante.\n\nProtege a la víctima y a ti mismo: Asegúrate de que no haya peligros inmediatos como tráfico, cables eléctricos caídos, fuego, gases tóxicos, etc. Si la situación es peligrosa, no te acerques. Tu seguridad es lo primero.\n\nAsegura el lugar: Si es posible y seguro, señaliza la zona para evitar que otras personas resulten heridas (por ejemplo, con un triángulo de seguridad en caso de accidente de tráfico).\n\nPaso 2: A - Avisar / Alertar\nUna vez que la escena es segura, el siguiente paso es alertar a los servicios de emergencia.\n\nMarca el número de emergencia: En la mayoría de los países, el número universal es 911. Tenlo a la mano en tu app.\n\nHabla con claridad y calma: Proporciona la siguiente información al operador:\n\nIdentifícate: Di tu nombre y, si es el caso, que eres un voluntario de la Cruz Roja.\n\nLugar Exacto: Proporciona la dirección, el nombre de la calle, la intersección, y cualquier punto de referencia que ayude a localizarlos rápidamente.\n\nLo que pasó: Describe brevemente el tipo de emergencia (accidente de tráfico, caída, paro cardíaco, etc.).\n\nNúmero de víctimas: Informa cuántas personas necesitan ayuda.\n\nCondición de las víctimas: Describe su estado de conciencia, si están respirando, si hay sangrado visible, etc.\n\nNo cuelgues: No termines la llamada hasta que el operador te lo indique. Es posible que te den instrucciones adicionales mientras esperas la llegada de la ayuda.\n\nPaso 3: S - Socorrer\nDespués de proteger la escena y avisar, es hora de brindar ayuda.\n\nAplica los primeros auxilios: Utiliza los conocimientos que has aprendido en los manuales de esta aplicación (control de signos vitales, manejo de hemorragias, RCP, etc.) para ayudar a la víctima en lo que llegue la ayuda profesional.\n\nMantén la calma: Transmite tranquilidad a la persona lesionada y quédate con ella en todo momento.\"',
+                          FFLocalizations.of(context).getText(
+                            '55e7ziei' /* El protocolo de activación de ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

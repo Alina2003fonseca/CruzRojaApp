@@ -127,7 +127,9 @@ class _PaginaQuemaduraElectricaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Quemadura Electrica',
+                          FFLocalizations.of(context).getText(
+                            'yl7wt4x3' /* Quemadura Electrica */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -151,7 +153,11 @@ class _PaginaQuemaduraElectricaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Pasos de primeros auxilios\nGarantizar la seguridad: 🚨\n\nDesconecta la fuente de energía (baja el interruptor, desenchufa el aparato).\n\nSi no puedes, separa a la persona del contacto eléctrico usando un objeto seco y no conductor.\n\nNO toques a la persona con las manos desnudas si aún está en contacto con la corriente.\n\nLlamar a emergencias:\n\nLlama inmediatamente a los servicios de emergencia (como el 911).\n\nLas quemaduras eléctricas pueden causar un daño interno severo, incluso si las quemaduras externas parecen leves. Es fundamental que un profesional médico evalúe a la víctima.\n\nEvaluar a la víctima:\n\nVerifica si la persona está consciente y si respira.\n\nSi no respira o no tiene pulso, y estás entrenado, inicia la reanimación cardiopulmonar (RCP) inmediatamente.\n\nTratar la quemadura:\n\nUna vez que la persona esté a salvo y la fuente de electricidad esté desconectada, busca las zonas de entrada y salida de la corriente, que suelen ser más oscuras o carbonizadas. El daño interno puede ser mucho mayor que el que se ve en la piel.\n\nCubre las quemaduras con un apósito estéril, una gasa o un paño limpio y seco.\n\nNo uses toallas o mantas, ya que las fibras pueden adherirse a las quemaduras.\n\nNo apliques ungüentos, hielo o remedios caseros.\n\nMonitorear a la persona:\n\nMantén a la persona acostada con las piernas elevadas, si es posible, para ayudar a prevenir el shock.\n\nCúbrela con una manta para mantenerla caliente y evitar la hipotermia.\n\nPermanece con la víctima hasta que llegue la ayuda profesional, observando su estado de conciencia y respiración.\n\nQué NO hacer:\nNo toques a la persona con tus manos desnudas si sigue en contacto con la corriente.\n\nNo muevas a la persona a menos que sea absolutamente necesario para sacarla de peligro.\n\nNo retires la ropa o las joyas que estén pegadas a las quemaduras.\n\nNo apliques cremas, ungüentos ni hielo en la quemadura.\n\nNo rompas las ampollas.',
+                          FFLocalizations.of(context).getText(
+                            'zeelluxs' /* Pasos de primeros auxilios
+Gar... */
+                            ,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

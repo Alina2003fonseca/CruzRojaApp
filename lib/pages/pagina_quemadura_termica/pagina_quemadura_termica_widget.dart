@@ -128,7 +128,9 @@ class _PaginaQuemaduraTermicaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Quemadura termica',
+                          FFLocalizations.of(context).getText(
+                            '8e8fajrt' /* Quemadura termica */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaQuemaduraTermicaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Una quemadura térmica es una lesión en la piel y tejidos subyacentes causada por el contacto con una fuente de calor, como llamas, líquidos calientes, superficies calientes o vapor. Este tipo de quemadura puede variar desde leves, como quemaduras solares, hasta graves, como aquellas causadas por fuego o explosiones. \nCausas comunes de quemaduras térmicas:\nContacto con llamas: Incendios, velas, fogatas, etc.\nLíquidos calientes: Agua hirviendo, vapor, aceite caliente, etc.\nSuperficies calientes: Planchas, estufas, hornos, etc.\nExposición al sol: Quemaduras solares. \nTipos de quemaduras térmicas (según la profundidad):\nQuemaduras de primer grado:\nAfectan solo la capa externa de la piel, causando enrojecimiento, dolor leve e hinchazón.\nQuemaduras de segundo grado:\nAfectan tanto la capa externa como la subyacente de la piel, causando dolor intenso, ampollas, hinchazón y enrojecimiento.\nQuemaduras de tercer grado:\nAfectan todas las capas de la piel y pueden dañar los tejidos subyacentes, causando dolor mínimo, piel blanca, marrón o quemada, y en casos graves, daño nervioso. \nTratamiento:\nEl tratamiento de una quemadura térmica depende de su gravedad y extensión. En general, se recomienda enfriar la quemadura con agua fresca (no helada) durante varios minutos, proteger la herida con una venda estéril y buscar atención médica si la quemadura es profunda o extensa, según la Asociación Española de Pediatría (AEP). \nPrevención:\nMantener a los niños alejados de fuentes de calor, como estufas, hornos, líquidos calientes y fuego.\nInstalar detectores de humo y mantenerlos en buen estado.\nNo dejar velas encendidas sin supervisión.\nUsar protectores solares y ropa adecuada para protegerse del sol.\nTomar precauciones al cocinar y usar líquidos calientes',
+                          FFLocalizations.of(context).getText(
+                            'gx4e3nm5' /* Una quemadura térmica es una l... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

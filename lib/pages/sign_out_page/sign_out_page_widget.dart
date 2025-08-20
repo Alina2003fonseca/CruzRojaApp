@@ -72,7 +72,9 @@ class _SignOutPageWidgetState extends State<SignOutPageWidget> {
             ],
           ),
           title: Text(
-            'Cerrar Sesión',
+            FFLocalizations.of(context).getText(
+              'twpxcqlu' /* Cerrar Sesión */,
+            ),
             textAlign: TextAlign.center,
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
@@ -105,7 +107,9 @@ class _SignOutPageWidgetState extends State<SignOutPageWidget> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Text(
-                    '¿Quieres Cerrar Sesión?',
+                    FFLocalizations.of(context).getText(
+                      'ggx8no7r' /* ¿Quieres Cerrar Sesión? */,
+                    ),
                     textAlign: TextAlign.center,
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
@@ -128,7 +132,9 @@ class _SignOutPageWidgetState extends State<SignOutPageWidget> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
-                    'Si cierras tu sesión actual, deberás iniciarla de nuevo.',
+                    FFLocalizations.of(context).getText(
+                      'l57nnmjk' /* Si cierras tu sesión actual, d... */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FontWeight.w500,
@@ -176,7 +182,9 @@ class _SignOutPageWidgetState extends State<SignOutPageWidget> {
                           ignoreRedirect: true,
                         );
                       },
-                      text: 'Cerrar Sesión',
+                      text: FFLocalizations.of(context).getText(
+                        'vkpsee63' /* Cerrar Sesión */,
+                      ),
                       options: FFButtonOptions(
                         height: 50.0,
                         padding: EdgeInsetsDirectional.fromSTEB(

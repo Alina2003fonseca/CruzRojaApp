@@ -150,7 +150,9 @@ class _UnidadesPageWidgetState extends State<UnidadesPageWidget> {
                                           CrossAxisAlignment.start,
                                       children: [
                                         Text(
-                                          'Unidad San José',
+                                          FFLocalizations.of(context).getText(
+                                            '111v18m4' /* Unidad San José */,
+                                          ),
                                           style: FlutterFlowTheme.of(context)
                                               .labelSmall
                                               .override(
@@ -171,7 +173,9 @@ class _UnidadesPageWidgetState extends State<UnidadesPageWidget> {
                                               ),
                                         ),
                                         Text(
-                                          'Ambulancia Central',
+                                          FFLocalizations.of(context).getText(
+                                            'xvlr76s5' /* Ambulancia Central */,
+                                          ),
                                           style: FlutterFlowTheme.of(context)
                                               .headlineMedium
                                               .override(
@@ -192,7 +196,9 @@ class _UnidadesPageWidgetState extends State<UnidadesPageWidget> {
                                               ),
                                         ),
                                         Text(
-                                          'Atención inmediata ante accidentes, traslados y emergencias médicas. Unidad disponible en zona centro de San José.\n',
+                                          FFLocalizations.of(context).getText(
+                                            'olec3vyx' /* Atención inmediata ante accide... */,
+                                          ),
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -222,7 +228,10 @@ class _UnidadesPageWidgetState extends State<UnidadesPageWidget> {
                                                   SolicitarUnidadPageWidget
                                                       .routeName);
                                             },
-                                            text: 'Solicitar Unidad',
+                                            text: FFLocalizations.of(context)
+                                                .getText(
+                                              '0qos6w21' /* Solicitar Unidad */,
+                                            ),
                                             options: FFButtonOptions(
                                               width: double.infinity,
                                               height: 48.0,

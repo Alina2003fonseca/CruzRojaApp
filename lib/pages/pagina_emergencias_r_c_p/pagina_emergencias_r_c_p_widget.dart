@@ -128,7 +128,9 @@ class _PaginaEmergenciasRCPWidgetState extends State<PaginaEmergenciasRCPWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'RCP en adultos',
+                          FFLocalizations.of(context).getText(
+                            'f14d12aw' /* RCP en adultos */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaEmergenciasRCPWidgetState extends State<PaginaEmergenciasRCPWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La Reanimación Cardiopulmonar (RCP) es un procedimiento de emergencia vital para salvar la vida de una persona que ha sufrido un paro cardíaco. Su objetivo es mantener el flujo de sangre y oxígeno hacia el cerebro y otros órganos vitales hasta que llegue la ayuda médica profesional. La RCP de alta calidad y sin interrupciones es la clave para la supervivencia.\n\nPaso a Paso de la RCP en Adultos\n1. Evalúa la Escena y la Persona\n\nAsegúrate de que la escena es segura para ti y para la víctima.\n\nVerifica el estado de conciencia: Toca a la persona, háblale en voz alta y pregunta: \"¿Se encuentra bien?\".\n\n2. Activa el Sistema de Emergencia\n\nSi la persona no responde, pide ayuda inmediatamente.\n\nLlama al 911 o al número de emergencia local y, si hay alguien más contigo, pídele que busque un DEA (Desfibrilador Externo Automático).\n\n3. Inicia las Compresiones (Paso C)\n\nAcuéstate a un lado de la víctima, de rodillas.\n\nColoca el talón de una mano en el centro del pecho de la víctima (en el esternón, entre los pezones).\n\nColoca la otra mano encima de la primera, entrelazando los dedos.\n\nMantén los brazos rectos, usa el peso de tu cuerpo y presiona fuerte y rápido.\n\nFrecuencia: 100 a 120 compresiones por minuto (al ritmo de la canción \"Stayin\' Alive\").\n\nProfundidad: Al menos 5 cm (2 pulgadas).\n\n4. Abre la Vía Aérea (Paso A)\n\nDespués de 30 compresiones, inclina suavemente la cabeza de la víctima hacia atrás con una mano y eleva el mentón con los dedos de la otra mano.\n\n5. Da las Respiraciones (Paso B)\n\nCon la vía aérea abierta, tapa la nariz de la víctima.\n\nHaz un sello hermético con tu boca sobre la boca de la víctima.\n\nDa 2 respiraciones de rescate, asegurándote de que el pecho se eleva en cada una.\n\n6. Continúa el Ciclo\n\nContinúa el ciclo de 30 compresiones y 2 respiraciones de rescate hasta que:\n\nLa persona empiece a moverse.\n\nLlegue el personal de emergencia.\n\nTe sientas agotado y no puedas continuar.\n\nImportante: Si no te sientes cómodo dando respiraciones de rescate, puedes realizar solo compresiones torácicas continuas y sin interrupciones hasta que llegue la ayuda.\n\nAviso Importante\nEste manual es una guía, pero no sustituye un curso formal de RCP con un instructor certificado. Te recomendamos encarecidamente buscar capacitación práctica para dominar estas habilidades.',
+                          FFLocalizations.of(context).getText(
+                            'z75zt3we' /* La Reanimación Cardiopulmonar ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

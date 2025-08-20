@@ -73,7 +73,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
           backgroundColor: Color(0xFFC01010),
           automaticallyImplyLeading: false,
           title: Text(
-            'Crear una Cuenta',
+            FFLocalizations.of(context).getText(
+              '2zxrexr3' /* Crear una Cuenta */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -103,7 +105,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Text(
-                      'Nombre Completo',
+                      FFLocalizations.of(context).getText(
+                        'n2nj38qf' /* Nombre Completo */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -152,7 +156,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'Nombre Completo',
+                            hintText: FFLocalizations.of(context).getText(
+                              't3969ulu' /* Nombre Completo */,
+                            ),
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -242,7 +248,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Text(
-                      'Correo Electrónico',
+                      FFLocalizations.of(context).getText(
+                        'sxrenesa' /* Correo Electrónico */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -290,7 +298,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'Correo Electrónico',
+                            hintText: FFLocalizations.of(context).getText(
+                              'keu5jg0v' /* Correo Electrónico */,
+                            ),
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -378,7 +388,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Text(
-                      'Contraseña',
+                      FFLocalizations.of(context).getText(
+                        'xty723of' /* Contraseña */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -427,7 +439,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'Contraseña',
+                            hintText: FFLocalizations.of(context).getText(
+                              'pg6yupli' /* Contraseña */,
+                            ),
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -528,7 +542,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Text(
-                      'Confrimar Contraseña',
+                      FFLocalizations.of(context).getText(
+                        'o90iwlf8' /* Confrimar Contraseña */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -578,7 +594,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'Confirmar Contraseña',
+                            hintText: FFLocalizations.of(context).getText(
+                              'ax4chyhp' /* Confirmar Contraseña */,
+                            ),
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -681,7 +699,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisSize: MainAxisSize.max,
                   children: [
                     Text(
-                      'Fecha de Nacimiento',
+                      FFLocalizations.of(context).getText(
+                        '3al7g5sr' /* Fecha de Nacimiento */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -729,7 +749,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'dd/mm/yyyy',
+                            hintText: FFLocalizations.of(context).getText(
+                              '4bsebmiv' /* dd/mm/yyyy */,
+                            ),
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -820,7 +842,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
                     Text(
-                      'Rol',
+                      FFLocalizations.of(context).getText(
+                        'wzq4njp4' /* Rol */,
+                      ),
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
                             font: GoogleFonts.inter(
                               fontWeight: FlutterFlowTheme.of(context)
@@ -887,7 +911,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
                                         .bodyMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Select...',
+                          hintText: FFLocalizations.of(context).getText(
+                            'qsiq3cdv' /* Select... */,
+                          ),
                           icon: Icon(
                             Icons.keyboard_arrow_down_rounded,
                             color: FlutterFlowTheme.of(context).secondaryText,
@@ -1016,7 +1042,9 @@ class _SignUpPageWidgetState extends State<SignUpPageWidget> {
 
                         safeSetState(() {});
                       },
-                      text: 'Crear',
+                      text: FFLocalizations.of(context).getText(
+                        'r5e9qzou' /* Crear */,
+                      ),
                       options: FFButtonOptions(
                         height: 40.0,
                         padding: EdgeInsetsDirectional.fromSTEB(

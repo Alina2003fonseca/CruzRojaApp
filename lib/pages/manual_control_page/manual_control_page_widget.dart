@@ -1,6 +1,7 @@
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'manual_control_page_model.dart';
@@ -49,7 +50,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Manual de Control de Signos',
+            FFLocalizations.of(context).getText(
+              'o7ckksdp' /* Manual de Control de Signos */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -181,7 +184,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Evaluación inicial',
+                                            FFLocalizations.of(context).getText(
+                                              'jluachgv' /* Evaluación inicial */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -215,11 +220,21 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaSignosEvaluacionWidget.routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -293,7 +308,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Frecuencia cardiaca',
+                                            FFLocalizations.of(context).getText(
+                                              'pjizvypw' /* Frecuencia cardiaca */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -327,11 +344,22 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaSignosRitmocardiacoWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -405,7 +433,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Frecuencia respiratoria',
+                                            FFLocalizations.of(context).getText(
+                                              '1uq0k2vo' /* Frecuencia respiratoria */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -439,11 +469,22 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaSignosRespiracionWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -517,7 +558,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Presión arterial',
+                                            FFLocalizations.of(context).getText(
+                                              '87yzsfxi' /* Presión arterial */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -551,11 +594,21 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaSignosPresionWidget.routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),
@@ -629,7 +682,9 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Temperatura',
+                                            FFLocalizations.of(context).getText(
+                                              'ley2ku1n' /* Temperatura */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -663,11 +718,22 @@ class _ManualControlPageWidgetState extends State<ManualControlPageWidget> {
                                     ),
                                   ),
                                 ),
-                                Icon(
-                                  Icons.chevron_right_rounded,
-                                  color: FlutterFlowTheme.of(context)
-                                      .secondaryText,
-                                  size: 24.0,
+                                InkWell(
+                                  splashColor: Colors.transparent,
+                                  focusColor: Colors.transparent,
+                                  hoverColor: Colors.transparent,
+                                  highlightColor: Colors.transparent,
+                                  onTap: () async {
+                                    context.pushNamed(
+                                        PaginaSignosTemperaturaWidget
+                                            .routeName);
+                                  },
+                                  child: Icon(
+                                    Icons.chevron_right_rounded,
+                                    color: FlutterFlowTheme.of(context)
+                                        .secondaryText,
+                                    size: 24.0,
+                                  ),
                                 ),
                               ],
                             ),

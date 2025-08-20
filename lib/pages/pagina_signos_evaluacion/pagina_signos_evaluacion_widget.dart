@@ -128,7 +128,9 @@ class _PaginaSignosEvaluacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Evaluacion inicial de signos vitales',
+                          FFLocalizations.of(context).getText(
+                            '742i272e' /* Evaluacion inicial de signos v... */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaSignosEvaluacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          '\"La evaluación inicial es el primer y más importante paso en cualquier emergencia médica. Su objetivo es identificar rápidamente situaciones de riesgo vital que necesiten atención inmediata. Esta evaluación se basa en una secuencia lógica para asegurar que no se omita ningún punto crítico.\n\nEl método más reconocido es el ABCDE o la revisión de la conciencia y los signos vitales. Este protocolo es esencial para guiar nuestras acciones y determinar si la persona necesita asistencia profesional urgente (llamando a los servicios de emergencia como el 911).\"\n\nABCDE: El Protocolo de Evaluación Inicial\nA continuación, puedes incluir una breve descripción de cada letra para que el usuario entienda el concepto. Puedes usar viñetas o pequeños párrafos para cada una.\n\nA (Airway - Vía Aérea):\n\n¿Qué evaluar? Asegurar que la vía aérea de la persona esté despejada. ¿Está consciente? ¿Puede hablar? Si no, ¿hay algún objeto obstruyendo su garganta?\n\nAcción: Si la persona no está consciente y su respiración es ruidosa o ausente, se debe abrir la vía aérea inclinando la cabeza hacia atrás y elevando la barbilla.\n\nB (Breathing - Respiración):\n\n¿Qué evaluar? Comprobar si la persona respira de manera normal y con facilidad.\n\nAcción: Si no respira, es una emergencia. Se debe iniciar la Reanimación Cardiopulmonar (RCP).\n\nC (Circulation - Circulación):\n\n¿Qué evaluar? Revisar si el corazón está latiendo y si hay hemorragias graves.\n\nAcción: Si la persona no tiene pulso, se debe iniciar RCP. Si hay sangrado visible, se debe aplicar presión directa para controlarlo.\n\nD (Disability - Discapacidad o Nivel de Consciencia):\n\n¿Qué evaluar? Evaluar el nivel de conciencia. ¿Responde al llamado? ¿Reacciona al dolor?\n\nAcción: Este punto ayuda a determinar la gravedad del estado neurológico de la persona.\n\nE (Exposure - Exposición):\n\n¿Qué evaluar? Exponer a la persona para buscar otras lesiones no visibles (por ejemplo, en la espalda o el abdomen) y protegerla del entorno (frío, calor).\n\nAcción: Cubrir al paciente después de la evaluación para mantener su temperatura corporal.\n\n\n\n',
+                          FFLocalizations.of(context).getText(
+                            '2wl3f0y9' /* "La evaluación inicial es el p... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

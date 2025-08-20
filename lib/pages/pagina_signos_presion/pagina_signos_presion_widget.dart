@@ -128,7 +128,9 @@ class _PaginaSignosPresionWidgetState extends State<PaginaSignosPresionWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Presion Arterial',
+                          FFLocalizations.of(context).getText(
+                            '645xpjw0' /* Presion Arterial */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaSignosPresionWidgetState extends State<PaginaSignosPresionWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La presión arterial es la fuerza que ejerce la sangre contra las paredes de las arterias mientras el corazón bombea. Es una medida vital de cuán bien está funcionando el sistema circulatorio. Se compone de dos valores:\n\nPresión Sistólica: Es el número más alto y representa la presión cuando el corazón late y empuja la sangre hacia las arterias.\n\nPresión Diastólica: Es el número más bajo y representa la presión en las arterias cuando el corazón está en reposo, entre latidos.\n\nAmbos números son importantes para evaluar la salud del corazón y de los vasos sanguíneos.\n\n¿Por qué es importante medir la presión arterial?\nDiagnóstico de Emergencias: Una presión arterial anormalmente baja (hipotensión) puede ser un signo de shock, sangrado interno o una reacción alérgica grave.\n\nMonitoreo de la Salud: Una presión alta (hipertensión) a largo plazo aumenta el riesgo de ataque cardíaco, accidente cerebrovascular y daño renal.\n\nCómo medir la presión arterial\nLa medición se realiza con un tensiómetro (esfigmomanómetro) y, a menudo, un estetoscopio. Aunque los dispositivos automáticos son más comunes, entender el proceso manual es fundamental:\n\nPreparación: La persona debe estar sentada en calma, con el brazo apoyado a la altura del corazón.\n\nColocación: El brazalete se coloca en la parte superior del brazo, justo por encima del codo.\n\nMedición: El brazalete se infla para detener temporalmente el flujo de sangre. Luego, se desinfla lentamente mientras se escucha (con el estetoscopio) el primer latido (presión sistólica) y el último latido (presión diastólica).\n\nNota: Para una capacitación en primeros auxilios, es más importante reconocer los síntomas de presión anormal (mareos, desmayos, dolor de pecho) que dominar la técnica de medición manual, ya que requiere equipo especializado.\n\nValores de Referencia (Adultos)\nNormal: Menos de 120 / 80 mmHg.\n\nElevada: 120-129 / menos de 80 mmHg.\n\nHipertensión (etapa 1): 130-139 / 80-89 mmHg.\n\nHipertensión (etapa 2): 140 / 90 mmHg o más.\n\nRecuerda que estos valores son guías generales y un médico es quien debe realizar el diagnóstico.\n',
+                          FFLocalizations.of(context).getText(
+                            '7zlqmhcy' /* La presión arterial es la fuer... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

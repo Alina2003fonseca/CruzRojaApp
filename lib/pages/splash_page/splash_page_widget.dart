@@ -221,7 +221,9 @@ class _SplashPageWidgetState extends State<SplashPageWidget>
                         padding:
                             EdgeInsetsDirectional.fromSTEB(0.0, 44.0, 0.0, 0.0),
                         child: Text(
-                          'Cruz Roja',
+                          FFLocalizations.of(context).getText(
+                            'hh3uwtxc' /* Cruz Roja */,
+                          ),
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
                               .override(
@@ -244,7 +246,9 @@ class _SplashPageWidgetState extends State<SplashPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             44.0, 8.0, 44.0, 0.0),
                         child: Text(
-                          'Conectando unidades, personas y emergencias. Accedé a tu cuenta y continuá salvando vidas.',
+                          FFLocalizations.of(context).getText(
+                            'orfbj3r1' /* Conectando unidades, personas ... */,
+                          ),
                           textAlign: TextAlign.center,
                           style:
                               FlutterFlowTheme.of(context).titleSmall.override(
@@ -285,7 +289,9 @@ class _SplashPageWidgetState extends State<SplashPageWidget>
                           onPressed: () async {
                             context.pushNamed(SignInPageWidget.routeName);
                           },
-                          text: 'Acceder',
+                          text: FFLocalizations.of(context).getText(
+                            'gmwabdr5' /* Acceder */,
+                          ),
                           options: FFButtonOptions(
                             width: 230.0,
                             height: 52.0,

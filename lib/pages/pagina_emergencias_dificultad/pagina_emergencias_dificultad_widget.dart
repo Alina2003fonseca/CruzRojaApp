@@ -129,7 +129,9 @@ class _PaginaEmergenciasDificultadWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Dificultad respiratoria',
+                          FFLocalizations.of(context).getText(
+                            '16sklgu1' /* Dificultad respiratoria */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaEmergenciasDificultadWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La dificultad respiratoria es un síntoma que indica que una persona no está recibiendo suficiente oxígeno. A diferencia de un atragantamiento, la vía aérea no está completamente bloqueada, pero la respiración es difícil y trabajosa. Esta es una emergencia médica que requiere atención profesional inmediata.\n\nCómo Reconocer la Dificultad Respiratoria\nPresta atención a las siguientes señales:\n\nRespiración rápida o lenta: La persona respira de manera anormalmente rápida o, por el contrario, muy lentamente.\n\nRespiración ruidosa: Se pueden escuchar silbidos (sibilancias), ronquidos o un gorgoteo al respirar.\n\nUso de músculos accesorios: Se observa que la persona se esfuerza para respirar, usando los músculos del cuello y los hombros.\n\nCambio en el color de la piel: Los labios, la cara o las uñas pueden ponerse azules o pálidos.\n\nSensación de pánico: La persona se muestra ansiosa o asustada.\n\nPosición de la persona: Puede inclinarse hacia adelante en busca de aire.\n\nProcedimiento: Qué Hacer\nPaso 1: Llama al 911 (o al número de emergencia)\n\nEsta es una emergencia. Llama a los servicios de emergencia de inmediato y describe lo que está sucediendo.\n\nPaso 2: Mantén la Calma\n\nHabla con la persona de forma tranquila y tranquilizadora. Tu calma puede reducir su ansiedad y ayudarla a respirar mejor.\n\nPaso 3: Ayuda a la Persona a Sentarse\n\nNo la acuestes. Ayúdala a sentarse en una posición cómoda, preferiblemente inclinada hacia adelante. Esta posición facilita la expansión de los pulmones.\n\nPaso 4: Afloja la Ropa Ajustada\n\nAfloja cualquier prenda que pueda restringir la respiración, como cuellos de camisa, corbatas o cinturones.\n\nPaso 5: No Ofrezcas Comida o Bebida\n\nNo le des nada a la persona para comer o beber. Esto podría empeorar la situación.\n\nPaso 6: Administra Medicación si es Necesario\n\nSi la persona tiene un inhalador (para asma) o alguna otra medicación prescrita para problemas respiratorios, ayúdala a usarla si te lo pide y te sientes cómodo haciéndolo.\n\nAviso Importante\nEste manual es una guía, no un sustituto de la atención médica profesional. Una vez que has llamado a los servicios de emergencia, tu rol es brindar apoyo y consuelo hasta que lleguen los profesionales.',
+                          FFLocalizations.of(context).getText(
+                            'm1ecfnn4' /* La dificultad respiratoria es ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

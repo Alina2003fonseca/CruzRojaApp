@@ -115,7 +115,9 @@ class _MovilizacionPageWidgetState extends State<MovilizacionPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Movilización de Pacientes',
+                          FFLocalizations.of(context).getText(
+                            '3eeu3kbg' /* Movilización de Pacientes */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -139,7 +141,9 @@ class _MovilizacionPageWidgetState extends State<MovilizacionPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La movilización de pacientes comprende maniobras y dispositivos para mover o trasladar a una persona de forma segura y digna. Se basa en evaluación primaria (A–B–C), protección de la columna ante sospecha de trauma, control del dolor, comunicación empática y coordinación del equipo. Su objetivo es prevenir daños, optimizar ventilación y perfusión y asegurar un traslado oportuno, con registro de las intervenciones y uso correcto de EPP.',
+                          FFLocalizations.of(context).getText(
+                            'xdw6ke18' /* La movilización de pacientes c... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

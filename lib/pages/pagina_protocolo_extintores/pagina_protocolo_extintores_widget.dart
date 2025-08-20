@@ -94,7 +94,7 @@ class _PaginaProtocoloExtintoresWidgetState
               size: 30.0,
             ),
             onPressed: () async {
-              context.pushNamed(ProtocoloPageWidget.routeName);
+              context.pushNamed(ManualProtocoloWidget.routeName);
             },
           ),
           title: Align(
@@ -129,7 +129,9 @@ class _PaginaProtocoloExtintoresWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Extintores',
+                          FFLocalizations.of(context).getText(
+                            'h3l9rof0' /* Extintores */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,11 @@ class _PaginaProtocoloExtintoresWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Uso Básico de Extintores\nUn extintor es un dispositivo portátil diseñado para apagar o controlar incendios pequeños. Es una herramienta poderosa, pero solo es efectiva si se usa de manera correcta y en el momento adecuado. El objetivo principal en cualquier emergencia de incendio es siempre la evacuación, y el uso de un extintor solo debe considerarse si el fuego es pequeño, manejable y tu vida no corre peligro.\n\nClases de Fuego y Tipos de Extintores\nEs fundamental usar el extintor correcto para cada tipo de fuego. Puedes reconocer la clase de fuego y el tipo de extintor por las etiquetas.\n\nClase A: Fuego en materiales sólidos (madera, papel, tela). Se usa extintor de agua o espuma.\n\nClase B: Fuego en líquidos o gases inflamables (gasolina, aceite, solventes). Se usa extintor de polvo químico o CO2.\n\nClase C: Fuego en equipos eléctricos bajo tensión (electrodomésticos, cables). Se usa extintor de polvo químico o CO2.\n\nNota: La mayoría de los extintores de uso general en hogares y oficinas son de polvo químico y son efectivos para las clases A, B y C.\n\nEl Procedimiento P.A.S.S.\nPara usar un extintor de forma segura y eficaz, solo tienes que recordar las siglas P.A.S.S.:\n\nP (Pull - Tirar): Tira del pasador de seguridad que se encuentra en la parte superior del extintor. Esto rompe el sello y permite que el extintor funcione.\n\nA (Aim - Apuntar): Apunta la boquilla del extintor a la base del fuego, no a las llamas. Atacando la base, cortarás la fuente de combustible.\n\nS (Squeeze - Apretar): Aprieta la manija o palanca para liberar el agente extintor. Mantén el extintor en posición vertical.\n\nS (Sweep - Barrer): Barre la boquilla de un lado a otro en la base del fuego hasta que las llamas se apaguen.\n\nReglas de Seguridad Cruciales\nTen una vía de escape: Asegúrate de que tienes un camino libre hacia la salida a tus espaldas antes de intentar apagar el fuego.\n\nNo uses el extintor en un incendio grande. Si el fuego es más grande que un bote de basura o si el humo te impide respirar, abandona el lugar inmediatamente y evacúa.\n\nNo te quedes sin extintor. Si el extintor se vacía y el fuego no se apaga, sal de inmediato.',
+                          FFLocalizations.of(context).getText(
+                            'pjyge9aa' /* Uso Básico de Extintores
+Un ex... */
+                            ,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

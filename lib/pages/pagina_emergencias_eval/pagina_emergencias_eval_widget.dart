@@ -128,7 +128,9 @@ class _PaginaEmergenciasEvalWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Evaluacion Primaria',
+                          FFLocalizations.of(context).getText(
+                            '8wb07k1c' /* Evaluacion Primaria */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaEmergenciasEvalWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La evaluación primaria es una revisión rápida, sistemática y de no más de 60 segundos que busca identificar y tratar las condiciones que ponen en riesgo la vida de una persona de manera inmediata. Su objetivo es estabilizar a la víctima antes de buscar otras lesiones.\n\nEl protocolo más usado por los profesionales de la salud se conoce como A-B-C-D-E. Cada letra corresponde a un paso que debes seguir en orden.\n\nPaso a Paso del Protocolo A-B-C-D-E\n1. A (Airway - Vía Aérea):\n\n¿La persona puede respirar?\n\nAcción: Revisa si la vía aérea está abierta y sin obstrucciones. Si la persona está consciente y puede hablar, su vía aérea está despejada. Si está inconsciente, inclina su cabeza suavemente hacia atrás y eleva su mentón para abrirla.\n\n2. B (Breathing - Respiración):\n\n¿La persona está respirando?\n\nAcción: Una vez que la vía aérea está abierta, observa, escucha y siente la respiración. Acerca tu mejilla a la boca y nariz de la víctima para sentir su aliento, mientras observas si su pecho se eleva y desciende. Si no respira, es una emergencia.\n\n3. C (Circulation - Circulación):\n\n¿La persona tiene pulso y no tiene hemorragias graves?\n\nAcción: Revisa el pulso (en la muñeca o el cuello). Busca y controla cualquier sangrado visible que sea abundante (hemorragia). Si hay sangrado masivo, debes detenerlo inmediatamente aplicando presión.\n\n4. D (Disability - Nivel de Consciencia):\n\n¿Cuál es el nivel de respuesta de la persona?\n\nAcción: Evalúa su nivel de consciencia usando el método A.V.P.U.:\n\nA - Alerta: ¿Está despierta y consciente?\n\nV - Verbal: ¿Responde cuando le hablas?\n\nP - Dolor (Pain): ¿Responde a un estímulo doloroso?\n\nU - Inconsciente (Unresponsive): No responde a ningún estímulo.\n\n5. E (Exposure - Exposición):\n\n¿Hay otras lesiones o condiciones que necesiten atención?\n\nAcción: Si es posible, revisa el cuerpo completo de la víctima en busca de otras lesiones (quemaduras, fracturas, etc.). Cubre a la persona para mantener su temperatura corporal y protegerla del entorno.\n\nLa evaluación primaria es un ciclo continuo. Si la condición de la víctima cambia, debes volver a evaluar desde el inicio (A).',
+                          FFLocalizations.of(context).getText(
+                            'byvcqphv' /* La evaluación primaria es una ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

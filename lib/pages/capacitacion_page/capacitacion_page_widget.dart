@@ -56,7 +56,9 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Capacitación',
+            FFLocalizations.of(context).getText(
+              'l7flx07y' /* Capacitación */,
+            ),
             style: FlutterFlowTheme.of(context).titleLarge.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -118,10 +120,14 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                           EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       tabs: [
                         Tab(
-                          text: 'Manuales',
+                          text: FFLocalizations.of(context).getText(
+                            'tuk9f4zl' /* Manuales */,
+                          ),
                         ),
                         Tab(
-                          text: 'Videos',
+                          text: FFLocalizations.of(context).getText(
+                            'ma13lilf' /* Videos */,
+                          ),
                         ),
                       ],
                       controller: _model.tabBarController,
@@ -181,7 +187,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Manejo de Quemaduras',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                '4vxd550q' /* Manejo de Quemaduras */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -260,7 +269,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Control de Signos Vitales',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                'jsu0mhnb' /* Control de Signos Vitales */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -339,7 +351,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Botiquín de Primeros Auxilios',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                'rnjxqch8' /* Botiquín de Primeros Auxilios */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -418,7 +433,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Protocolo de Evacuación',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                'g2xna9fy' /* Protocolo de Evacuación */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -498,7 +516,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Manual de Emergencias Médicas',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                '4e6qi3ne' /* Manual de Emergencias Médicas */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -590,7 +611,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              ' Movilización de Pacientes',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                'xs7xti0l' /*  Movilización de Pacientes */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -686,7 +710,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                   .fromSTEB(
                                                       16.0, 0.0, 0.0, 0.0),
                                               child: Text(
-                                                'Quemaduras',
+                                                FFLocalizations.of(context)
+                                                    .getText(
+                                                  'lr37sti7' /* Quemaduras */,
+                                                ),
                                                 style:
                                                     FlutterFlowTheme.of(context)
                                                         .bodyLarge
@@ -779,7 +806,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Protocolo de Evacuación',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                'rcmj2ky0' /* Protocolo de Evacuación */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge
@@ -858,7 +888,10 @@ class _CapacitacionPageWidgetState extends State<CapacitacionPageWidget>
                                                 EdgeInsetsDirectional.fromSTEB(
                                                     16.0, 0.0, 0.0, 0.0),
                                             child: Text(
-                                              'Movilización de Pacientes',
+                                              FFLocalizations.of(context)
+                                                  .getText(
+                                                '8b9w90ac' /* Movilización de Pacientes */,
+                                              ),
                                               style:
                                                   FlutterFlowTheme.of(context)
                                                       .bodyLarge

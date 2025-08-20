@@ -128,7 +128,9 @@ class _PaginaSignosTemperaturaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Temperatura corporal',
+                          FFLocalizations.of(context).getText(
+                            '9a7qd3jk' /* Temperatura corporal */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaSignosTemperaturaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La temperatura corporal es una medida de la capacidad del cuerpo para generar y eliminar calor. Mantener una temperatura interna estable es esencial para el buen funcionamiento de los órganos. Es un indicador clave de si el cuerpo está luchando contra una infección o si se expone a condiciones extremas de calor o frío.\n\n¿Por qué es importante medir la temperatura?\nFiebre (Hipertermia): Una temperatura elevada es un signo común de que el cuerpo está luchando contra una infección o enfermedad. Una fiebre muy alta puede ser peligrosa, especialmente en niños pequeños.\n\nHipotermia: Una temperatura corporal anormalmente baja puede ser el resultado de una exposición prolongada al frío. Es una condición de emergencia que requiere atención médica inmediata.\n\nCómo medir la temperatura de forma correcta\nLa medición se realiza con un termómetro. Los más comunes son los termómetros digitales, que son rápidos, precisos y seguros.\n\nLimpieza: Limpia la punta del termómetro con alcohol o agua y jabón antes de usarlo.\n\nColocación:\n\nBucal (Oral): Coloca la punta del termómetro debajo de la lengua y mantén la boca cerrada.\n\nAxilar: Coloca la punta en la axila y presiona el brazo firmemente contra el cuerpo. Este método es menos preciso que el oral o rectal.\n\nRectal: (Más común en bebés y niños pequeños) Es la forma más precisa, pero requiere mucho cuidado.\n\nEspera: Mantén el termómetro en su lugar hasta que emita un pitido o una señal.\n\nLectura: Retira el termómetro y lee el resultado.\n\nValores de Referencia (Adultos)\nTemperatura Normal: 36.5°C a 37.5°C (97.7°F a 99.5°F).\n\nFiebre Baja: 37.6°C a 38°C (99.7°F a 100.4°F).\n\nFiebre Moderada: 38.1°C a 39°C (100.5°F a 102.2°F).\n\nFiebre Alta: Por encima de 39°C (102.2°F).\n\nNota: La temperatura axilar suele ser 0.5°C más baja que la temperatura oral.\"',
+                          FFLocalizations.of(context).getText(
+                            '6y97mwk6' /* La temperatura corporal es una... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

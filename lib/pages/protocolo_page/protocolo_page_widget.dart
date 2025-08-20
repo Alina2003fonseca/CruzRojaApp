@@ -115,7 +115,9 @@ class _ProtocoloPageWidgetState extends State<ProtocoloPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Protocolo de Evacuación',
+                          FFLocalizations.of(context).getText(
+                            'zomtfeqe' /* Protocolo de Evacuación */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -139,7 +141,9 @@ class _ProtocoloPageWidgetState extends State<ProtocoloPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'El protocolo de evacuación establece acciones claras para salir de forma segura ante una emergencia. Prioriza la vida, usa rutas señalizadas, punto de encuentro y conteo de personas, sin usar ascensores ni regresar al edificio hasta autorización.',
+                          FFLocalizations.of(context).getText(
+                            'ynfy32r3' /* El protocolo de evacuación est... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

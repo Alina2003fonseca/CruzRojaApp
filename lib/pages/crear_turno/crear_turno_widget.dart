@@ -85,7 +85,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
               backgroundColor: Color(0xFFC01010),
               automaticallyImplyLeading: false,
               title: Text(
-                'Crear Turno',
+                FFLocalizations.of(context).getText(
+                  'i28iisnk' /* Crear Turno */,
+                ),
                 style: FlutterFlowTheme.of(context).headlineMedium.override(
                       font: GoogleFonts.interTight(
                         fontWeight: FontWeight.bold,
@@ -116,7 +118,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Text(
-                          'Rol',
+                          FFLocalizations.of(context).getText(
+                            'ut9e57it' /* Rol */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).bodyMedium.override(
                                     font: GoogleFonts.inter(
@@ -185,7 +189,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                                         .bodyMedium
                                         .fontStyle,
                                   ),
-                              hintText: 'Select...',
+                              hintText: FFLocalizations.of(context).getText(
+                                'b59yysgr' /* Select... */,
+                              ),
                               icon: Icon(
                                 Icons.keyboard_arrow_down_rounded,
                                 color:
@@ -218,7 +224,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Text(
-                          'Nombre del trabajador',
+                          FFLocalizations.of(context).getText(
+                            '6q8s1uo6' /* Nombre del trabajador */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).bodyMedium.override(
                                     font: GoogleFonts.inter(
@@ -269,7 +277,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                                         .bodyMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Select...',
+                          hintText: FFLocalizations.of(context).getText(
+                            '1m4zl9bu' /* Select... */,
+                          ),
                           icon: Icon(
                             Icons.keyboard_arrow_down_rounded,
                             color: FlutterFlowTheme.of(context).secondaryText,
@@ -299,7 +309,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Text(
-                          'Fecha del turno',
+                          FFLocalizations.of(context).getText(
+                            'mf3g9hj9' /* Fecha del turno */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).bodyMedium.override(
                                     font: GoogleFonts.inter(
@@ -348,7 +360,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                                           .labelMedium
                                           .fontStyle,
                                     ),
-                                hintText: 'dd/mm/yyyy',
+                                hintText: FFLocalizations.of(context).getText(
+                                  '67rxqsh7' /* dd/mm/yyyy */,
+                                ),
                                 hintStyle: FlutterFlowTheme.of(context)
                                     .labelMedium
                                     .override(
@@ -446,7 +460,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Text(
-                          'Inicio del turno',
+                          FFLocalizations.of(context).getText(
+                            'ow1ohl70' /* Inicio del turno */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).bodyMedium.override(
                                     font: GoogleFonts.inter(
@@ -495,7 +511,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                                           .labelMedium
                                           .fontStyle,
                                     ),
-                                hintText: 'HH:mm',
+                                hintText: FFLocalizations.of(context).getText(
+                                  '4k4amptd' /* HH:mm */,
+                                ),
                                 hintStyle: FlutterFlowTheme.of(context)
                                     .labelMedium
                                     .override(
@@ -591,7 +609,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Text(
-                          'Fin del tunro',
+                          FFLocalizations.of(context).getText(
+                            'ec0g8l4g' /* Fin del turno */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).bodyMedium.override(
                                     font: GoogleFonts.inter(
@@ -640,7 +660,9 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
                                           .labelMedium
                                           .fontStyle,
                                     ),
-                                hintText: 'HH:mm',
+                                hintText: FFLocalizations.of(context).getText(
+                                  'ojeqt8ev' /* HH:mm */,
+                                ),
                                 hintStyle: FlutterFlowTheme.of(context)
                                     .labelMedium
                                     .override(
@@ -832,14 +854,16 @@ class _CrearTurnoWidgetState extends State<CrearTurnoWidget> {
 
                             safeSetState(() {});
                           },
-                          text: 'Crear Turno',
+                          text: FFLocalizations.of(context).getText(
+                            'vuc8gayx' /* Crear Turno */,
+                          ),
                           options: FFButtonOptions(
                             height: 40.0,
                             padding: EdgeInsetsDirectional.fromSTEB(
                                 16.0, 0.0, 16.0, 0.0),
                             iconPadding: EdgeInsetsDirectional.fromSTEB(
                                 0.0, 0.0, 0.0, 0.0),
-                            color: FlutterFlowTheme.of(context).success,
+                            color: Color(0xFFC20909),
                             textStyle: FlutterFlowTheme.of(context)
                                 .titleSmall
                                 .override(

@@ -1,6 +1,7 @@
 import '/auth/firebase_auth/auth_util.dart';
 import '/backend/backend.dart';
 import '/flutter_flow/flutter_flow_animations.dart';
+import '/flutter_flow/flutter_flow_language_selector.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/custom_functions.dart' as functions;
@@ -88,7 +89,9 @@ class _HomePageWidgetState extends State<HomePageWidget>
           backgroundColor: Color(0xFFC01010),
           automaticallyImplyLeading: false,
           title: Text(
-            'Home',
+            FFLocalizations.of(context).getText(
+              'agc000lm' /* Home */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -277,7 +280,9 @@ class _HomePageWidgetState extends State<HomePageWidget>
               Align(
                 alignment: AlignmentDirectional(0.0, 0.0),
                 child: Text(
-                  'Hola, equipo 👋',
+                  FFLocalizations.of(context).getText(
+                    'ro8bfldo' /* Hola, equipo 👋 */,
+                  ),
                   textAlign: TextAlign.justify,
                   style: FlutterFlowTheme.of(context).displaySmall.override(
                         font: GoogleFonts.interTight(
@@ -290,6 +295,44 @@ class _HomePageWidgetState extends State<HomePageWidget>
                         fontStyle: FontStyle.italic,
                       ),
                 ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation']!),
+              ),
+              Row(
+                mainAxisSize: MainAxisSize.max,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  FlutterFlowLanguageSelector(
+                    width: 200.0,
+                    height: 40.0,
+                    backgroundColor:
+                        FlutterFlowTheme.of(context).secondaryBackground,
+                    borderColor: Colors.transparent,
+                    dropdownIconColor:
+                        FlutterFlowTheme.of(context).secondaryText,
+                    borderRadius: 8.0,
+                    textStyle: FlutterFlowTheme.of(context).bodyMedium.override(
+                          font: GoogleFonts.inter(
+                            fontWeight: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .fontWeight,
+                            fontStyle: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .fontStyle,
+                          ),
+                          letterSpacing: 0.0,
+                          fontWeight: FlutterFlowTheme.of(context)
+                              .bodyMedium
+                              .fontWeight,
+                          fontStyle:
+                              FlutterFlowTheme.of(context).bodyMedium.fontStyle,
+                        ),
+                    hideFlags: true,
+                    flagSize: 24.0,
+                    flagTextGap: 8.0,
+                    currentLanguage: FFLocalizations.of(context).languageCode,
+                    languages: FFLocalizations.languages(),
+                    onChanged: (lang) => setAppLanguage(context, lang),
+                  ),
+                ],
               ),
             ].divide(SizedBox(height: 10.0)).around(SizedBox(height: 10.0)),
           ),

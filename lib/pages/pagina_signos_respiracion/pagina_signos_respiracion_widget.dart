@@ -128,7 +128,9 @@ class _PaginaSignosRespiracionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Frecuencia respiratoria',
+                          FFLocalizations.of(context).getText(
+                            'qk2b00u1' /* Frecuencia respiratoria */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaSignosRespiracionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La frecuencia respiratoria es el número de respiraciones que una persona realiza en un minuto. Al igual que el pulso, es un signo vital que nos da información crucial sobre el estado de salud y el funcionamiento del sistema respiratorio. Una respiración normal es silenciosa, sin esfuerzo y rítmica.\n\n¿Por qué es importante medir la frecuencia respiratoria?\nIdentifica problemas respiratorios: Una respiración muy rápida (taquipnea) o muy lenta (bradipnea) puede indicar problemas graves, como dificultades respiratorias, shock o incluso la presencia de toxinas.\n\nEvalúa la función pulmonar: Nos ayuda a saber si los pulmones están oxigenando el cuerpo de manera efectiva.\n\nResponde a emergencias: La frecuencia respiratoria cambia rápidamente en respuesta a una lesión, enfermedad o estrés emocional.\n\nCómo medir la frecuencia respiratoria de forma correcta\nObserva discretamente: El mejor momento para medir la frecuencia respiratoria es mientras tomas el pulso, sin que la persona se dé cuenta. Esto evita que cambie voluntariamente su patrón de respiración.\n\nObserva el movimiento: Cuenta cada vez que el pecho de la persona se eleva y baja (una respiración completa).\n\nUsa un reloj con segundero: Cuenta las respiraciones durante 30 segundos y multiplica el resultado por 2 para obtener el total de respiraciones por minuto.\n\nValores de Referencia (en reposo)\nAdultos: 12 - 20 respiraciones por minuto.\n\nNiños: 18 - 30 respiraciones por minuto.\n\nBebés: 30 - 60 respiraciones por minuto.\n\nNota: Una respiración anormalmente lenta o rápida, o una respiración ruidosa, es una señal de alarma que requiere atención médica profesional.\"\n',
+                          FFLocalizations.of(context).getText(
+                            'zn9bebc9' /* La frecuencia respiratoria es ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

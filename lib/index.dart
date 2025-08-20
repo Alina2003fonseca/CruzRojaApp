@@ -92,3 +92,13 @@ export '/pages/pagina_movilizacion_seguridad/pagina_movilizacion_seguridad_widge
     show PaginaMovilizacionSeguridadWidget;
 export '/pages/pagina_movilizacion_decision/pagina_movilizacion_decision_widget.dart'
     show PaginaMovilizacionDecisionWidget;
+export '/pages/pagina_movilizacion_translado/pagina_movilizacion_translado_widget.dart'
+    show PaginaMovilizacionTransladoWidget;
+export '/pages/pagina_movilizacion_levantamiento/pagina_movilizacion_levantamiento_widget.dart'
+    show PaginaMovilizacionLevantamientoWidget;
+export '/pages/pagina_movilizacion_fijacion/pagina_movilizacion_fijacion_widget.dart'
+    show PaginaMovilizacionFijacionWidget;
+export '/pages/roles/roles_widget.dart' show RolesWidget;
+export '/pages/agregar_rol/agregar_rol_widget.dart' show AgregarRolWidget;
+export '/pages/editar_rol_copy/editar_rol_copy_widget.dart'
+    show EditarRolCopyWidget;

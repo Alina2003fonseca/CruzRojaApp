@@ -267,7 +267,9 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
         FFRoute(
           name: PanelAdminUsuariosWidget.routeName,
           path: PanelAdminUsuariosWidget.routePath,
-          builder: (context, params) => PanelAdminUsuariosWidget(),
+          builder: (context, params) => params.isEmpty
+              ? NavBarPage(initialPage: 'PanelAdminUsuarios')
+              : PanelAdminUsuariosWidget(),
         ),
         FFRoute(
           name: PaginaSignosEvaluacionWidget.routeName,
@@ -358,6 +360,37 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           name: PaginaMovilizacionDecisionWidget.routeName,
           path: PaginaMovilizacionDecisionWidget.routePath,
           builder: (context, params) => PaginaMovilizacionDecisionWidget(),
+        ),
+        FFRoute(
+          name: PaginaMovilizacionTransladoWidget.routeName,
+          path: PaginaMovilizacionTransladoWidget.routePath,
+          builder: (context, params) => PaginaMovilizacionTransladoWidget(),
+        ),
+        FFRoute(
+          name: PaginaMovilizacionLevantamientoWidget.routeName,
+          path: PaginaMovilizacionLevantamientoWidget.routePath,
+          builder: (context, params) => PaginaMovilizacionLevantamientoWidget(),
+        ),
+        FFRoute(
+          name: PaginaMovilizacionFijacionWidget.routeName,
+          path: PaginaMovilizacionFijacionWidget.routePath,
+          builder: (context, params) => PaginaMovilizacionFijacionWidget(),
+        ),
+        FFRoute(
+          name: RolesWidget.routeName,
+          path: RolesWidget.routePath,
+          builder: (context, params) =>
+              params.isEmpty ? NavBarPage(initialPage: 'Roles') : RolesWidget(),
+        ),
+        FFRoute(
+          name: AgregarRolWidget.routeName,
+          path: AgregarRolWidget.routePath,
+          builder: (context, params) => AgregarRolWidget(),
+        ),
+        FFRoute(
+          name: EditarRolCopyWidget.routeName,
+          path: EditarRolCopyWidget.routePath,
+          builder: (context, params) => EditarRolCopyWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
       observers: [routeObserver],

@@ -68,7 +68,9 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'Solicitar Unidad',
+                FFLocalizations.of(context).getText(
+                  'tke8jyss' /* Solicitar Unidad */,
+                ),
                 style: FlutterFlowTheme.of(context).headlineMedium.override(
                       font: GoogleFonts.interTight(
                         fontWeight: FlutterFlowTheme.of(context)
@@ -87,7 +89,9 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
                     ),
               ),
               Text(
-                'Complete los datos para enviar la solicitud',
+                FFLocalizations.of(context).getText(
+                  'zek95odb' /* Complete los datos para enviar... */,
+                ),
                 style: FlutterFlowTheme.of(context).labelMedium.override(
                       font: GoogleFonts.inter(
                         fontWeight:
@@ -164,7 +168,10 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
                                         TextCapitalization.words,
                                     obscureText: false,
                                     decoration: InputDecoration(
-                                      labelText: 'Teléfono de contacto',
+                                      labelText:
+                                          FFLocalizations.of(context).getText(
+                                        'kjpuxb2z' /* Teléfono de contacto */,
+                                      ),
                                       labelStyle: FlutterFlowTheme.of(context)
                                           .labelLarge
                                           .override(
@@ -334,7 +341,10 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
                                         TextCapitalization.words,
                                     obscureText: false,
                                     decoration: InputDecoration(
-                                      labelText: 'Ubicación',
+                                      labelText:
+                                          FFLocalizations.of(context).getText(
+                                        'rhauwb3a' /* Ubicación */,
+                                      ),
                                       labelStyle: FlutterFlowTheme.of(context)
                                           .labelLarge
                                           .override(
@@ -504,7 +514,10 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
                                         TextCapitalization.words,
                                     obscureText: false,
                                     decoration: InputDecoration(
-                                      labelText: 'Observaciones...',
+                                      labelText:
+                                          FFLocalizations.of(context).getText(
+                                        'mw9aygv2' /* Observaciones... */,
+                                      ),
                                       labelStyle: FlutterFlowTheme.of(context)
                                           .labelLarge
                                           .override(
@@ -700,7 +713,9 @@ class _SolicitarUnidadPageWidgetState extends State<SolicitarUnidadPageWidget> {
 
                         context.pushNamed(HomePageWidget.routeName);
                       },
-                      text: 'Enviar Solicitud',
+                      text: FFLocalizations.of(context).getText(
+                        '51i2citp' /* Enviar Solicitud */,
+                      ),
                       options: FFButtonOptions(
                         width: double.infinity,
                         height: 48.0,

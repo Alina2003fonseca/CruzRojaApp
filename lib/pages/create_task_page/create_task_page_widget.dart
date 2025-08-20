@@ -60,7 +60,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
           backgroundColor: Color(0xFFC01010),
           automaticallyImplyLeading: false,
           title: Text(
-            'Crear Reporte',
+            FFLocalizations.of(context).getText(
+              'zjd438sb' /* Crear Reporte */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -88,7 +90,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Text(
-                    'Tipo de emergencia',
+                    FFLocalizations.of(context).getText(
+                      'ad0gestx' /* Tipo de emergencia */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FlutterFlowTheme.of(context)
@@ -131,7 +135,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Tipo de emergencia',
+                          hintText: FFLocalizations.of(context).getText(
+                            'eie9yapz' /* Tipo de emergencia */,
+                          ),
                           hintStyle:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
@@ -204,7 +210,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Text(
-                    'Detalles',
+                    FFLocalizations.of(context).getText(
+                      'a165scfm' /* Detalles */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FlutterFlowTheme.of(context)
@@ -251,7 +259,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Describa brevemente la situación',
+                          hintText: FFLocalizations.of(context).getText(
+                            '6al15tt8' /* Describa brevemente la situaci... */,
+                          ),
                           hintStyle:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
@@ -338,7 +348,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Text(
-                    ' Estado',
+                    FFLocalizations.of(context).getText(
+                      'fggccgky' /*  Estado */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FlutterFlowTheme.of(context)
@@ -359,9 +371,22 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                   FlutterFlowDropDown<String>(
                     controller: _model.estadodelreporteInputValueController ??=
                         FormFieldController<String>(
-                      _model.estadodelreporteInputValue ??= 'Pending',
+                      _model.estadodelreporteInputValue ??=
+                          FFLocalizations.of(context).getText(
+                        '4b9w4k0s' /* Pending */,
+                      ),
                     ),
-                    options: ['Pending', 'Completed', 'In Progress'],
+                    options: [
+                      FFLocalizations.of(context).getText(
+                        'uhxvxxb6' /* Pending */,
+                      ),
+                      FFLocalizations.of(context).getText(
+                        'rs0lk2yf' /* Completed */,
+                      ),
+                      FFLocalizations.of(context).getText(
+                        'z8av5ivp' /* In Progress */,
+                      )
+                    ],
                     onChanged: (val) => safeSetState(
                         () => _model.estadodelreporteInputValue = val),
                     width: 328.8,
@@ -379,7 +404,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
                           fontStyle:
                               FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                         ),
-                    hintText: 'Estado del reporte',
+                    hintText: FFLocalizations.of(context).getText(
+                      '4nd7ttzt' /* Estado del reporte */,
+                    ),
                     icon: Icon(
                       Icons.keyboard_arrow_down_rounded,
                       color: FlutterFlowTheme.of(context).secondaryText,
@@ -457,7 +484,9 @@ class _CreateTaskPageWidgetState extends State<CreateTaskPageWidget> {
 
                       safeSetState(() {});
                     },
-                    text: 'Enviar Reporte',
+                    text: FFLocalizations.of(context).getText(
+                      'kiq4igu3' /* Enviar Reporte */,
+                    ),
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:

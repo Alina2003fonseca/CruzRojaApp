@@ -128,7 +128,9 @@ class _PaginaQuemaduraQuimicaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Quemadura Quimica',
+                          FFLocalizations.of(context).getText(
+                            '5hk8tje0' /* Quemadura Quimica */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaQuemaduraQuimicaWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Las quemaduras químicas son lesiones graves que requieren una actuación rápida y adecuada. A continuación, se presenta una capacitación breve sobre los primeros auxilios en caso de quemadura química. Es importante recordar que esta información no reemplaza la capacitación profesional y que, en caso de quemadura grave, se debe buscar atención médica de emergencia de inmediato.\nPrincipios clave:\n\nPrioridad: ¡Detener la quemadura!\nEl objetivo principal es eliminar el agente químico de la piel lo más rápido posible para evitar que siga dañando los tejidos.\nSeguridad personal:Antes de ayudar a la persona afectada, asegúrate de que no corres peligro. Usa equipo de protección personal (EPP) como guantes, gafas y ropa protectora si la situación lo requiere.\nAgua, agua, y más agua:El agua es el tratamiento más eficaz para la mayoría de las quemaduras químicas. El enjuague debe ser abundante y prolongado.\n\nPasos a seguir:\n\n1.  Eliminar la causa:Si es un polvo, cepíllalo suavemente y con cuidado antes de usar agua para evitar que la reacción química se intensifique. Si es un líquido, retira el exceso con una tela absorbente.\n2.  Retirar la ropa y joyas: Quita rápidamente la ropa, joyas, cinturones, zapatos y cualquier otro elemento que haya estado en contacto con la sustancia química. Hazlo con cuidado para no irritar más la piel.\n3.  Enjuagar con agua:\n    * Mantén la zona afectada bajo un chorro de agua fría (no helada) durante al menos 20 minutos.\n    * No uses un chorro de agua fuerte para no dañar más la piel.\n    * Si la quemadura está en la cara o los ojos, enjuaga con abundante agua, manteniendo los párpados abiertos si es en los ojos.\n    * Si la quemadura es grande, usa una ducha de emergencia si está disponible.\n4.  **Cubrir la quemadura:**\n    * Después del enjuague, cubre la zona con un apósito estéril seco o con una tela limpia (como una sábana).\n    * Evita usar algodón, cremas, ungüentos o hielo directamente sobre la quemadura.\n    * Si los dedos de las manos o los pies están quemados, sepáralos con gasas limpias y secas.\n5.  Buscar ayuda médica:\n    * Las quemaduras químicas siempre requieren atención médica. Llama a los servicios de emergencia (911 o el número local) o traslada a la persona a un centro médico.\n    * Si es posible, lleva el envase o la ficha de seguridad de la sustancia química (MSDS) para que los profesionales médicos sepan qué producto fue el causante de la quemadura.\n6.  Controlar el estado de la persona:\n    Observa si la persona presenta signos de shock (piel fría y húmeda, pulso débil, respiración superficial).\n    * Mantén a la persona tranquila y abrígala para evitar la pérdida de calor corporal.\n\nQué NO hacer:\n\n* No apliques ungüentos, cremas, ni remedios caseros.\n* No intentes neutralizar la sustancia química con otra sustancia. Esto puede causar una reacción aún más fuerte.\n* No rompas las ampollas.\n* No intentes despegar la ropa que esté adherida a la quemadura.\n* No dejes a la persona sola.\n* No enfríes demasiado a la persona, solo la zona afectada.',
+                          FFLocalizations.of(context).getText(
+                            '6zkejfic' /* Las quemaduras químicas son le... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

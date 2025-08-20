@@ -93,7 +93,7 @@ class _PaginaBotiquinCuracionWidgetState
               size: 30.0,
             ),
             onPressed: () async {
-              context.pushNamed(ManualQuemaduraPageWidget.routeName);
+              context.pushNamed(ManualBotiquinPageWidget.routeName);
             },
           ),
           title: Align(
@@ -128,7 +128,9 @@ class _PaginaBotiquinCuracionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Desinfeccion y Curacion',
+                          FFLocalizations.of(context).getText(
+                            'o3qt409y' /* Desinfeccion y Curacion */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaBotiquinCuracionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La correcta desinfección y curación de heridas son pasos fundamentales en la atención de primeros auxilios. Un manejo adecuado previene infecciones, reduce el dolor y acelera el proceso de cicatrización. A continuación, se presenta una guía de capacitación básica sobre este tema.\n\n1. Desinfección de Heridas\nEl objetivo de la desinfección es limpiar la herida y eliminar los microorganismos (bacterias, virus, hongos) que pueden causar una infección.\n\nPaso a paso:\n\nLávese las manos: Antes de tocar la herida, lávese bien las manos con agua y jabón para evitar la transferencia de gérmenes. Si es posible, use guantes desechables.\n\nLimpie la herida: Use agua corriente (a ser posible, estéril) o solución salina para enjuagar la herida. Esto ayuda a eliminar la suciedad, los escombros y las bacterias superficiales.\n\nUse un antiséptico: Aplique un antiséptico como povidona yodada o clorhexidina. El peróxido de hidrógeno (agua oxigenada) y el alcohol no se recomiendan para heridas abiertas, ya que pueden dañar los tejidos sanos. Aplique el antiséptico desde el centro de la herida hacia afuera.\n\nSeque con cuidado: Use una gasa estéril para secar la herida con suaves toques. No frote, ya que podría irritar el tejido.\n\n2. Curación de Heridas\nUna vez desinfectada, la herida debe ser protegida para favorecer la cicatrización y evitar una nueva contaminación.\n\nPaso a paso:\n\nAplique un ungüento: Si tiene a la mano, puede aplicar una capa fina de pomada antibiótica. Esto ayuda a mantener la herida húmeda, lo cual es ideal para la cicatrización, y previene la infección.\n\nCubra la herida: Use una gasa estéril o un apósito adhesivo (curita) del tamaño adecuado. Asegúrese de que la gasa sea lo suficientemente grande para cubrir la herida completamente y que el adhesivo no quede sobre el área lesionada.\n\nFije el apósito: Use cinta adhesiva médica para asegurar la gasa. Si la herida es pequeña, una curita es suficiente.\n\nCambie el apósito: El apósito debe cambiarse al menos una vez al día, o con mayor frecuencia si se moja o se ensucia. Al cambiarlo, repita los pasos de limpieza y desinfección si es necesario.\n\nMonitoree la herida: Observe la herida para detectar signos de infección, como enrojecimiento, hinchazón, aumento del dolor, pus o un olor desagradable. Si observa alguno de estos síntomas, busque atención médica.\n\nPuntos Clave para Recordar\nPriorice la seguridad: Siempre lávese las manos y use guantes si es posible.\n\nNo use alcohol ni agua oxigenada para heridas abiertas.\n\nEvite el uso de algodón ya que puede dejar residuos en la herida.\n\nBusque atención médica si la herida es profunda, sangra abundantemente, no deja de sangrar, está en la cara o articulaciones, o si sospecha de una infección.\n\nEsta capacitación es un primer paso para la atención básica. Si desea profundizar en el tema o certificarse en primeros auxilios, le recomiendo buscar cursos con instituciones reconocidas en su área, como la Cruz Roja o la Media Luna Roja.',
+                          FFLocalizations.of(context).getText(
+                            'zd55yls5' /* La correcta desinfección y cur... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

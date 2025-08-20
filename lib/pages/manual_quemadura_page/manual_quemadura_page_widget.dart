@@ -50,7 +50,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Manual de Quemaduras',
+            FFLocalizations.of(context).getText(
+              'avkpk44m' /* Manual de Quemaduras */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -182,7 +184,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Evaluación inicial',
+                                            FFLocalizations.of(context).getText(
+                                              '896opbtk' /* Evaluación inicial */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -305,7 +309,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Quemadura térmica',
+                                            FFLocalizations.of(context).getText(
+                                              'aeh0o8bd' /* Quemadura térmica */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -427,7 +433,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Quemadura química',
+                                            FFLocalizations.of(context).getText(
+                                              'yfeoz1ux' /* Quemadura química */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -549,7 +557,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Quemadura eléctrica',
+                                            FFLocalizations.of(context).getText(
+                                              'vl4hx47r' /* Quemadura eléctrica */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -672,7 +682,9 @@ class _ManualQuemaduraPageWidgetState extends State<ManualQuemaduraPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Derivación urgente (Referir/911)',
+                                            FFLocalizations.of(context).getText(
+                                              'a59s3ijd' /* Derivación urgente (Referir/91... */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(

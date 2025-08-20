@@ -50,7 +50,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Manual de Botiquín',
+            FFLocalizations.of(context).getText(
+              '0bzprbqn' /* Manual de Botiquín */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -182,7 +184,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Hemorragias',
+                                            FFLocalizations.of(context).getText(
+                                              'bbv1m154' /* Hemorragias */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -305,7 +309,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Bioseguridad',
+                                            FFLocalizations.of(context).getText(
+                                              '9ig3xhys' /* Bioseguridad */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -428,7 +434,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Inmovilización',
+                                            FFLocalizations.of(context).getText(
+                                              'fu6bm3hh' /* Inmovilización */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -551,7 +559,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Desinfección y curación',
+                                            FFLocalizations.of(context).getText(
+                                              '2vvw4yai' /* Desinfección y curación */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(
@@ -673,7 +683,9 @@ class _ManualBotiquinPageWidgetState extends State<ManualBotiquinPageWidget> {
                                               EdgeInsetsDirectional.fromSTEB(
                                                   0.0, 0.0, 0.0, 4.0),
                                           child: Text(
-                                            'Instrumental y varios',
+                                            FFLocalizations.of(context).getText(
+                                              'b4q7ztq9' /* Instrumental y varios */,
+                                            ),
                                             style: FlutterFlowTheme.of(context)
                                                 .bodyLarge
                                                 .override(

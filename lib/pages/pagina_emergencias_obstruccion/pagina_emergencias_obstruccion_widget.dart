@@ -129,7 +129,9 @@ class _PaginaEmergenciasObstruccionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Obstruccion de vias aereas',
+                          FFLocalizations.of(context).getText(
+                            'ibtjyihq' /* Obstruccion de vias aereas */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaEmergenciasObstruccionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La obstrucción de la vía aérea, comúnmente conocida como atragantamiento, ocurre cuando un objeto extraño bloquea total o parcialmente el paso del aire a los pulmones. Es una emergencia que requiere una acción rápida y decidida.\n\nCómo Reconocer un Atragantamiento\nSeñal universal: La persona se lleva una o ambas manos al cuello.\n\nNo puede hablar, toser ni respirar.\n\nSu rostro puede tornarse azulado (cianosis).\n\nProcedimiento en un Adulto Consciente\nSi la persona está atragantándose y no puede hablar o toser, sigue estos pasos:\n\nPaso 1: Da Golpes en la Espalda\n\nColócate detrás de la persona.\n\nInclínala un poco hacia adelante.\n\nCon el talón de la mano, da 5 golpes firmes y secos entre sus omóplatos (en la parte superior de la espalda).\n\nPaso 2: Realiza la Maniobra de Heimlich (Compresiones Abdominales)\n\nSi los golpes en la espalda no funcionan, realiza la maniobra de Heimlich.\n\nPárate detrás de la persona.\n\nRodea su cintura con tus brazos.\n\nCierra una mano en un puño y colócala justo por encima de su ombligo.\n\nAgarra tu puño con tu otra mano.\n\nRealiza compresiones rápidas y ascendentes, como si quisieras levantar a la persona.\n\nRepite el procedimiento hasta que el objeto sea expulsado o la persona pierda el conocimiento.\n\nProcedimiento en un Adulto Inconsciente\nSi la persona que se atraganta pierde el conocimiento, sigue estos pasos inmediatamente:\n\nPaso 1: Llama a la Emergencia\n\nPide a alguien que llame al 911 o al número de emergencia y que busque un DEA.\n\nSi estás solo, haz la llamada tú mismo.\n\nPaso 2: Inicia la Reanimación Cardiopulmonar (RCP)\n\nColoca a la persona en el suelo.\n\nComienza las compresiones torácicas como lo harías en la RCP (30 compresiones, 2 ventilaciones).\n\nAntes de dar cada ventilación, revisa dentro de la boca de la persona para ver si puedes ver el objeto. Si lo ves, retíralo cuidadosamente.\n\nAviso Importante\nEste manual es una guía, pero no sustituye un curso formal de primeros auxilios. Te recomendamos encarecidamente buscar capacitación práctica para dominar estas habilidades.\n\n',
+                          FFLocalizations.of(context).getText(
+                            'qwjsmnb6' /* La obstrucción de la vía aérea... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

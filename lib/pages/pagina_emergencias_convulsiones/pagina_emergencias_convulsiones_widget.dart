@@ -129,7 +129,9 @@ class _PaginaEmergenciasConvulsionesWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Convulsiones',
+                          FFLocalizations.of(context).getText(
+                            'otbcilzj' /* Convulsiones */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaEmergenciasConvulsionesWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Una convulsión es una descarga eléctrica descontrolada en el cerebro que causa movimientos musculares involuntarios, rigidez y, a veces, pérdida de conciencia. Aunque puede parecer aterrador, tu principal objetivo es proteger a la persona de cualquier daño mientras dura el episodio.\n\nCómo Reconocer una Convulsión\nPérdida súbita de la conciencia.\n\nRigidez del cuerpo, seguida de movimientos involuntarios y espasmódicos de los brazos, piernas y cabeza.\n\nEmisión de sonidos o un grito al inicio de la convulsión.\n\nPosible mordedura de la lengua, labios, o espuma en la boca.\n\nProcedimiento: Qué Hacer\nPaso 1: Protege a la Persona\n\nAleja a la persona de cualquier objeto cercano (muebles, bordes afilados) que pueda causarle daño.\n\nColoca algo suave (como una chaqueta doblada) bajo su cabeza.\n\nPaso 2: Colócalo de Lado\n\nUna vez que los movimientos disminuyan, coloca a la persona suavemente sobre su costado en la posición de recuperación. Esto ayuda a que las vías respiratorias se mantengan despejadas y previene la aspiración de fluidos.\n\nPaso 3: Mide el Tiempo\n\nUsa un reloj para cronometrar la duración de la convulsión. Si dura más de 5 minutos, llama a emergencia.\n\nQué NO Hacer ⚠️\nNo restrinjas los movimientos de la persona. Sostenerla o intentar detener sus movimientos puede causar lesiones musculares o fracturas.\n\nNo pongas nada en la boca. Introducir objetos o tus dedos en la boca de una persona durante una convulsión puede causar una lesión grave o la obstrucción de la vía aérea.\n\nPaso 4: Después de la Convulsión\nPermanece al lado de la persona hasta que se recupere completamente.\n\nHabla con calma y tranquilidad.\n\nLa persona puede sentirse confundida, cansada o adormecida. Permítele descansar.\n\nPaso 5: Cuándo Llamar al 911\nDebes llamar inmediatamente a los servicios de emergencia si:\n\nEs la primera vez que la persona tiene una convulsión.\n\nLa convulsión dura más de 5 minutos.\n\nSe presentan varias convulsiones seguidas.\n\nLa persona tiene dificultad para respirar después de la convulsión.\n\nLa convulsión ocurre en el agua.\n\n',
+                          FFLocalizations.of(context).getText(
+                            'vzkbbho9' /* Una convulsión es una descarga... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

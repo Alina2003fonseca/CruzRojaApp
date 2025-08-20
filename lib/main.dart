@@ -101,6 +101,7 @@ class _MyAppState extends State<MyApp> {
       locale: _locale,
       supportedLocales: const [
         Locale('es'),
+        Locale('en'),
       ],
       theme: ThemeData(
         brightness: Brightness.light,
@@ -149,6 +150,8 @@ class _NavBarPageState extends State<NavBarPage> {
       'UnidadesPage': UnidadesPageWidget(),
       'ChatdelTurnoPage': ChatdelTurnoPageWidget(),
       'TurnosActualesPage': TurnosActualesPageWidget(),
+      'PanelAdminUsuarios': PanelAdminUsuariosWidget(),
+      'Roles': RolesWidget(),
     };
     final currentIndex = tabs.keys.toList().indexOf(_currentPageName);
 
@@ -173,7 +176,9 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.home,
               size: 24.0,
             ),
-            label: 'Home',
+            label: FFLocalizations.of(context).getText(
+              '9i11sc81' /* Home */,
+            ),
             tooltip: '',
           ),
           BottomNavigationBarItem(
@@ -181,7 +186,9 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.report,
               size: 24.0,
             ),
-            label: 'Home',
+            label: FFLocalizations.of(context).getText(
+              '4220shrk' /* Home */,
+            ),
             tooltip: '',
           ),
           BottomNavigationBarItem(
@@ -189,7 +196,9 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.video_collection,
               size: 24.0,
             ),
-            label: 'Shop',
+            label: FFLocalizations.of(context).getText(
+              '9on6sl8n' /* Shop */,
+            ),
             tooltip: '',
           ),
           BottomNavigationBarItem(
@@ -197,7 +206,9 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.taxi_alert_outlined,
               size: 24.0,
             ),
-            label: 'Home',
+            label: FFLocalizations.of(context).getText(
+              'y7mb445j' /* Home */,
+            ),
             tooltip: '',
           ),
           BottomNavigationBarItem(
@@ -205,7 +216,9 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.wechat_outlined,
               size: 24.0,
             ),
-            label: '__',
+            label: FFLocalizations.of(context).getText(
+              'vd1nte44' /* __ */,
+            ),
             tooltip: '',
           ),
           BottomNavigationBarItem(
@@ -213,7 +226,29 @@ class _NavBarPageState extends State<NavBarPage> {
               Icons.groups,
               size: 24.0,
             ),
-            label: '__',
+            label: FFLocalizations.of(context).getText(
+              'u8uwi484' /* __ */,
+            ),
+            tooltip: '',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(
+              Icons.delete_sweep,
+              size: 24.0,
+            ),
+            label: FFLocalizations.of(context).getText(
+              'naa7ml7b' /* Home */,
+            ),
+            tooltip: '',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(
+              Icons.rule,
+              size: 24.0,
+            ),
+            label: FFLocalizations.of(context).getText(
+              'l3o9lgdy' /* Home */,
+            ),
             tooltip: '',
           )
         ],

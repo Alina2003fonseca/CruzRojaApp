@@ -4,6 +4,7 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -66,7 +67,9 @@ class _EscribirMensajePageWidgetState extends State<EscribirMensajePageWidget> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'Escribir Mensaje',
+                FFLocalizations.of(context).getText(
+                  'xri3mvl5' /* Escribir Mensaje */,
+                ),
                 style: FlutterFlowTheme.of(context).headlineMedium.override(
                       font: GoogleFonts.interTight(
                         fontWeight: FlutterFlowTheme.of(context)
@@ -146,7 +149,10 @@ class _EscribirMensajePageWidgetState extends State<EscribirMensajePageWidget> {
                                         TextCapitalization.words,
                                     obscureText: false,
                                     decoration: InputDecoration(
-                                      labelText: 'Escriba su Mensaje..',
+                                      labelText:
+                                          FFLocalizations.of(context).getText(
+                                        '9w25sriy' /* Escriba su Mensaje.. */,
+                                      ),
                                       labelStyle: FlutterFlowTheme.of(context)
                                           .labelLarge
                                           .override(
@@ -388,9 +394,13 @@ class _EscribirMensajePageWidgetState extends State<EscribirMensajePageWidget> {
                                 ),
                                 turnoMensajesRecordReference);
 
+                        context.pushNamed(ChatdelTurnoPageWidget.routeName);
+
                         safeSetState(() {});
                       },
-                      text: 'Enviar',
+                      text: FFLocalizations.of(context).getText(
+                        'h50hivpx' /* Enviar */,
+                      ),
                       options: FFButtonOptions(
                         width: double.infinity,
                         height: 48.0,

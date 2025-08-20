@@ -129,7 +129,9 @@ class _PaginaSignosRitmocardiacoWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Frecuencia cardiaca',
+                          FFLocalizations.of(context).getText(
+                            '3tdg0omh' /* Frecuencia cardiaca */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaSignosRitmocardiacoWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'La frecuencia cardíaca es el número de veces que el corazón late en un minuto. Medir el pulso es una forma sencilla de conocerla, y es un indicador vital del estado de salud de una persona. Una frecuencia cardíaca normal varía según la edad, el nivel de actividad y el estado de salud.\n\n¿Por qué es importante medir el pulso?\nIndica la función cardíaca: Un pulso muy rápido (taquicardia) o muy lento (bradicardia) puede ser señal de un problema médico.\n\nEvalúa la circulación: Un pulso débil o ausente puede indicar una circulación deficiente o un shock.\n\nResponde a situaciones de estrés: El pulso aumenta durante el ejercicio, la ansiedad o en una emergencia.\n\nCómo medir el pulso de forma correcta\nEncuentra el punto de pulso: El pulso radial (en la muñeca, del lado del pulgar) y el pulso carotídeo (en el cuello, al lado de la tráquea) son los más comunes.\n\nUsa los dedos correctos: Coloca tus dedos índice y medio (nunca el pulgar) sobre el punto de pulso.\n\nSiente los latidos: Aplica una presión suave hasta que sientas los latidos del corazón.\n\nCuenta los latidos: Usa un reloj con segundero. Cuenta los latidos durante 15 segundos y multiplica el resultado por 4. O, para mayor precisión, cuenta los latidos durante un minuto completo.\n\nValores de Referencia (Valores promedio de Frecuencia Cardíaca en reposo)\nAdultos: 60 - 100 latidos por minuto.\n\nNiños (1-12 años): 80 - 120 latidos por minuto.\n\nBebés: 100 - 160 latidos por minuto.\n\nNota: Estos valores son una guía. Es importante considerar la condición de la persona y si ha realizado actividad física recientemente.\"\n\n\n\n\n\n',
+                          FFLocalizations.of(context).getText(
+                            'ostwwldp' /* La frecuencia cardíaca es el n... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

@@ -129,7 +129,9 @@ class _PaginaMovilizacionDecisionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Evaluacion y decision de movilizar',
+                          FFLocalizations.of(context).getText(
+                            'rthqp7z6' /* Evaluacion y decision de movil... */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaMovilizacionDecisionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'El principio de oro en el rescate de una víctima es: \'No muevas a la víctima a menos que su vida esté en peligro inminente.\'\n\nLa movilización incorrecta puede causar lesiones graves, especialmente en la columna vertebral o el cuello, lo que podría resultar en parálisis.\n\nCuándo NO debes movilizar\nEn la mayoría de los casos, lo más seguro es dejar a la víctima en el lugar donde la encuentres. No la muevas si:\n\nNo hay un peligro inmediato: La escena es segura y la persona está estable.\n\nSospechas de lesión en la columna: Si la víctima cayó de una altura, sufrió un accidente de auto o se queja de dolor de espalda o cuello.\n\nLa víctima está consciente: Pídele que no se mueva y que mantenga la calma.\n\nCuándo SÍ debes movilizar (Excepciones)\nSolo debes considerar mover a una víctima en las siguientes situaciones extremas:\n\nHay un peligro inmediato: Un incendio, un derrumbe, una explosión, cables eléctricos caídos, o un vehículo que está a punto de explotar.\n\nNecesitas acceder a otra víctima: La persona que está más grave y que requiere ayuda urgente está debajo o detrás de otra víctima que se interpone en tu camino.\n\nPara realizar RCP: Si la persona no está en una superficie firme (por ejemplo, en una cama) y necesita RCP.\n\nTécnicas Básicas de Movilización de Emergencia\nSi te enfrentas a una de las excepciones anteriores, debes usar técnicas que minimicen el riesgo de lesiones.\n\nArrastre de emergencia: El método más seguro y rápido. Sujeta la ropa de la víctima por los hombros y arrástrala hacia una zona segura. No levantes a la víctima, simplemente arrástrala.\n\nArrastre de manta: Si tienes una manta, lona o sábana, colócala con cuidado debajo de la víctima y arrástrala usando la manta. Esto distribuye el peso y minimiza el riesgo de lesiones.\n\nCarga de bombero (para personas conscientes y sin lesiones graves): Consiste en cargar a la víctima sobre tu hombro, lo cual permite un traslado rápido y seguro.\n\nImportante: Estas técnicas son solo para situaciones de vida o muerte. No reemplazan la formación profesional.',
+                          FFLocalizations.of(context).getText(
+                            'd8737y5g' /* El principio de oro en el resc... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
@@ -196,7 +200,7 @@ class _PaginaMovilizacionDecisionWidgetState
                                   children: [
                                     FlutterFlowYoutubePlayer(
                                       url:
-                                          'https://youtu.be/cHhrk2IPmTk?si=0lQaiC5h8qSZqBiB',
+                                          'https://youtu.be/D1lKnHkXY2c?si=NEA1C_Imy9_9mm5M',
                                       autoPlay: false,
                                       looping: true,
                                       mute: false,

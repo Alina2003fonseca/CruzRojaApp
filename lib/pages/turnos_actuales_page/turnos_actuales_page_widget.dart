@@ -51,7 +51,9 @@ class _TurnosActualesPageWidgetState extends State<TurnosActualesPageWidget> {
           backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
           automaticallyImplyLeading: false,
           title: Text(
-            'Turnos Actuales',
+            FFLocalizations.of(context).getText(
+              'r3mvd1bb' /* Turnos Actuales */,
+            ),
             style: FlutterFlowTheme.of(context).headlineLarge.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -77,7 +79,9 @@ class _TurnosActualesPageWidgetState extends State<TurnosActualesPageWidget> {
               Padding(
                 padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 0.0, 0.0),
                 child: Text(
-                  'Personal en turno activo',
+                  FFLocalizations.of(context).getText(
+                    'cu4ucqck' /* Personal en turno activo */,
+                  ),
                   style: FlutterFlowTheme.of(context).labelMedium.override(
                         font: GoogleFonts.inter(
                           fontWeight: FlutterFlowTheme.of(context)
@@ -372,7 +376,9 @@ class _TurnosActualesPageWidgetState extends State<TurnosActualesPageWidget> {
                     onPressed: () async {
                       context.pushNamed(CrearTurnoWidget.routeName);
                     },
-                    text: 'Ingresar turno',
+                    text: FFLocalizations.of(context).getText(
+                      'hynt1m25' /* Ingresar turno */,
+                    ),
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:
@@ -404,60 +410,6 @@ class _TurnosActualesPageWidgetState extends State<TurnosActualesPageWidget> {
                     ),
                   ),
                 ],
-              ),
-              Expanded(
-                child: Align(
-                  alignment: AlignmentDirectional(1.0, 0.7),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.max,
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      FFButtonWidget(
-                        onPressed: () async {
-                          context.pushNamed(SignOutPageWidget.routeName);
-                        },
-                        text: '',
-                        icon: Icon(
-                          Icons.logout,
-                          size: 15.0,
-                        ),
-                        options: FFButtonOptions(
-                          width: 40.0,
-                          height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
-                              16.0, 0.0, 16.0, 0.0),
-                          iconAlignment: IconAlignment.start,
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
-                              0.0, 0.0, 0.0, 0.0),
-                          iconColor: FlutterFlowTheme.of(context).warning,
-                          color: Color(0xFFC01010),
-                          textStyle:
-                              FlutterFlowTheme.of(context).titleSmall.override(
-                                    font: GoogleFonts.interTight(
-                                      fontWeight: FlutterFlowTheme.of(context)
-                                          .titleSmall
-                                          .fontWeight,
-                                      fontStyle: FlutterFlowTheme.of(context)
-                                          .titleSmall
-                                          .fontStyle,
-                                    ),
-                                    color: Colors.white,
-                                    letterSpacing: 0.0,
-                                    fontWeight: FlutterFlowTheme.of(context)
-                                        .titleSmall
-                                        .fontWeight,
-                                    fontStyle: FlutterFlowTheme.of(context)
-                                        .titleSmall
-                                        .fontStyle,
-                                  ),
-                          elevation: 0.0,
-                          borderRadius: BorderRadius.circular(8.0),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
               ),
             ],
           ),

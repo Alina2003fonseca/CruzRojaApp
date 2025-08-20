@@ -94,7 +94,7 @@ class _PaginaProtocoloProcedimientoWidgetState
               size: 30.0,
             ),
             onPressed: () async {
-              context.pushNamed(ProtocoloPageWidget.routeName);
+              context.pushNamed(ManualProtocoloWidget.routeName);
             },
           ),
           title: Align(
@@ -129,7 +129,9 @@ class _PaginaProtocoloProcedimientoWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'procedimiento sobre rutas y salidas de evacuacion',
+                          FFLocalizations.of(context).getText(
+                            'i6mdn3zo' /* procedimiento sobre rutas y sa... */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaProtocoloProcedimientoWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Este es el plan de acción que debes seguir en el momento en que se activa una emergencia, ya sea en tu hogar, en el trabajo o en cualquier lugar público.\n\nPaso 1: Mantén la Calma y Evalúa la Situación\n\nAl escuchar una alarma o sentir un peligro (humo, temblor), mantén la serenidad.\n\nIdentifica el tipo de emergencia para saber si el peligro es inmediato.\n\nPaso 2: Activa la Alerta y Da la Alarma\n\nSi eres el primero en detectar el peligro, activa la alarma de incendio si hay una cerca.\n\nGrita la alarma a las personas a tu alrededor: \"¡Incendio!\", \"¡Evacuación!\".\n\nPaso 3: Sigue la Ruta de Evacuación Asignada\n\nDirígete a la ruta de evacuación más cercana que conozcas.\n\nSigue las señales verdes que indican la salida de emergencia.\n\nImportante: Camina, no corras, para evitar caídas y empujones.\n\nPaso 4: No Uses los Elevadores\n\nBajo ninguna circunstancia uses un elevador durante un incendio, un sismo o un corte de energía. Podrías quedar atrapado.\n\nUtiliza siempre las escaleras de emergencia.\n\nPaso 5: Ayuda a Quienes lo Necesiten\n\nSi ves a personas con movilidad reducida, adultos mayores o niños, ofréceles tu ayuda para que se desplacen con seguridad.\n\nSi estás en un grupo, no te separes de él.\n\nPaso 6: Dirígete al Punto de Encuentro Designado\n\nUna vez que estés fuera del edificio, no te detengas. Dirígete directamente al punto de encuentro previamente establecido.\n\nNo te detengas por objetos personales. Tu seguridad es la prioridad.\n\nPaso 7: Confirma tu Presencia y Espera Instrucciones\n\nAl llegar al punto de encuentro, repórtate con la persona encargada (jefe de brigada o coordinador).\n\nNo abandones el punto de encuentro por ningún motivo. Espera las indicaciones de las autoridades (bomberos, policía, etc.). Ellos son los únicos que pueden confirmar si el lugar es seguro para regresar o si debes irte.\n\nEste procedimiento te permitirá actuar de manera ordenada y eficiente, protegiendo tu vida y la de quienes te rodean.',
+                          FFLocalizations.of(context).getText(
+                            '643qklot' /* Este es el plan de acción que ... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

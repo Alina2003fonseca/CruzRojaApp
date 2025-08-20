@@ -94,7 +94,7 @@ class _PaginaProtocoloEvacuacionWidgetState
               size: 30.0,
             ),
             onPressed: () async {
-              context.pushNamed(ProtocoloPageWidget.routeName);
+              context.pushNamed(ManualProtocoloWidget.routeName);
             },
           ),
           title: Align(
@@ -129,7 +129,9 @@ class _PaginaProtocoloEvacuacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Rutas y salidas de evacuacion',
+                          FFLocalizations.of(context).getText(
+                            'tmfu616m' /* Rutas y salidas de evacuacion */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaProtocoloEvacuacionWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'Conocer las rutas y salidas de evacuación es una habilidad vital para responder de forma segura ante una emergencia como un incendio, un sismo o un derrumbe. La clave es tener un plan claro y ensayado de antemano.\n\nPrincipios Fundamentales\n1. Identifica las Rutas de Evacuación. 🚶\nSiempre que llegues a un nuevo lugar (hogar, trabajo, escuela), tómate un momento para ubicar al menos dos rutas de salida diferentes. Es crucial tener una alternativa si la ruta principal está bloqueada. Busca las señales verdes con el pictograma de una persona corriendo y la flecha que indica la dirección.\n\n2. Ubica los Puntos de Encuentro. 📍\nUn punto de encuentro es un lugar seguro y predeterminado fuera del edificio, lejos de cualquier peligro. Después de evacuar, todos deben dirigirse a este punto para que se pueda confirmar que nadie falta.\n\n3. Reconoce la Señalización. 🟢\nLas señales de evacuación son un lenguaje universal. Conocer su significado te permite moverte de forma rápida y segura en cualquier entorno:\n\nSeñales de salida de emergencia: Muestran el camino a las puertas o pasillos de salida.\n\nFlechas direccionales: Indican la dirección correcta a seguir.\n\nMapas de evacuación: Suelen estar en lugares visibles y muestran tu ubicación actual, las rutas de salida y los puntos de encuentro.\n\nReglas de Oro durante una Evacuación\nMantén la calma y actúa rápido. El pánico puede ser tan peligroso como la emergencia misma.\n\nSigue las rutas señalizadas. Son los caminos más seguros y despejados.\n\nNo uses los elevadores. En caso de incendio o sismo, pueden fallar y quedar atrapado. Usa siempre las escaleras.\n\nNo te devuelvas por objetos personales. La vida de las personas es lo único que importa en ese momento.\n\nAyuda a los demás. Si ves a alguien en apuros o a personas con movilidad reducida, acompáñalos hacia la salida.\n\nUna vez fuera, no vuelvas a entrar. Permanece en el punto de encuentro hasta que las autoridades indiquen que es seguro regresar.',
+                          FFLocalizations.of(context).getText(
+                            'byct2hh8' /* Conocer las rutas y salidas de... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

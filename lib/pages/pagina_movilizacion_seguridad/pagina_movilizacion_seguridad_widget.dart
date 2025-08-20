@@ -129,7 +129,9 @@ class _PaginaMovilizacionSeguridadWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Seguridad de la escena y EPP',
+                          FFLocalizations.of(context).getText(
+                            'vubty5bn' /* Seguridad de la escena y EPP */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -153,7 +155,9 @@ class _PaginaMovilizacionSeguridadWidgetState
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'El primer y más importante paso en cualquier emergencia es evaluar la seguridad del entorno. Un primer interviniente no puede ayudar a nadie si él mismo se convierte en una víctima. Tu seguridad es la máxima prioridad.\n\nPaso a Paso para Evaluar la Escena\nAnaliza la situación a distancia: Antes de acercarte, detente y observa el entorno. Hazte estas preguntas:\n\n¿Hay peligros evidentes? (Tráfico, cables eléctricos caídos, fuego, humo, productos químicos, gases tóxicos, etc.).\n\n¿Qué causó la lesión? (Un accidente de auto, una caída desde altura, etc.).\n\n¿Cuántas víctimas hay?\n\n¿Necesito ayuda profesional inmediata?\n\nProtégete a ti mismo: Si la escena no es segura, no entres. Tu rol es llamar a los servicios de emergencia (911) y esperar en un lugar seguro hasta que lleguen los profesionales.\n\nAsegura la zona: Si la escena es segura (o se puede hacer segura), puedes tomar medidas para proteger a la víctima y a otros, como encender las luces de emergencia del auto o alejar a los curiosos.\n\nEquipo de Protección Personal (EPP)\nEl EPP actúa como una barrera entre tú y los fluidos corporales de la víctima (sangre, saliva, etc.) para prevenir la transmisión de enfermedades. Su uso es vital en cualquier situación.\n\nElementos básicos de EPP:\n\nGuantes de látex o nitrilo: Son la barrera más importante. Debes usarlos siempre que vayas a tener contacto directo con la víctima.\n\nMascarilla con protección ocular: En situaciones donde pueda haber salpicaduras de sangre o fluidos, una mascarilla y protección para los ojos son cruciales.\n\nRecuerda: Si no tienes EPP, usa barreras improvisadas como una bolsa de plástico para las manos. ¡Cualquier barrera es mejor que ninguna!\n',
+                          FFLocalizations.of(context).getText(
+                            'd4f3w853' /* El primer y más importante pas... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(

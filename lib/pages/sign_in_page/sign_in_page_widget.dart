@@ -57,7 +57,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
           backgroundColor: Color(0xFFC01010),
           automaticallyImplyLeading: false,
           title: Text(
-            'Acceder a Cuenta',
+            FFLocalizations.of(context).getText(
+              'vw4hbgfi' /* Acceder a Cuenta */,
+            ),
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight: FontWeight.bold,
@@ -87,7 +89,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Text(
-                    'Correo Electrónico',
+                    FFLocalizations.of(context).getText(
+                      'pmue3w8p' /* Correo Electrónico */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FlutterFlowTheme.of(context)
@@ -134,7 +138,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Correo Electrónico',
+                          hintText: FFLocalizations.of(context).getText(
+                            'zkljjw72' /* Correo Electrónico */,
+                          ),
                           hintStyle:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
@@ -216,7 +222,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
                 mainAxisSize: MainAxisSize.max,
                 children: [
                   Text(
-                    'Contraseña',
+                    FFLocalizations.of(context).getText(
+                      'axnaumgm' /* Contraseña */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FlutterFlowTheme.of(context)
@@ -263,7 +271,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
                                         .labelMedium
                                         .fontStyle,
                                   ),
-                          hintText: 'Contraseña',
+                          hintText: FFLocalizations.of(context).getText(
+                            'ahxzdhin' /* Contraseña */,
+                          ),
                           hintStyle:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
@@ -426,7 +436,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
 
                       safeSetState(() {});
                     },
-                    text: 'Acceder',
+                    text: FFLocalizations.of(context).getText(
+                      'dx4h4efu' /* Acceder */,
+                    ),
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:
@@ -464,7 +476,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
-                    '¿No tienes una cuenta?',
+                    FFLocalizations.of(context).getText(
+                      'ziha8w6m' /* ¿No tienes una cuenta? */,
+                    ),
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           font: GoogleFonts.inter(
                             fontWeight: FontWeight.bold,
@@ -485,7 +499,9 @@ class _SignInPageWidgetState extends State<SignInPageWidget> {
 
                       context.pushNamed(SignUpPageWidget.routeName);
                     },
-                    text: 'Crear Cuenta',
+                    text: FFLocalizations.of(context).getText(
+                      'il936ih3' /* Crear Cuenta */,
+                    ),
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:

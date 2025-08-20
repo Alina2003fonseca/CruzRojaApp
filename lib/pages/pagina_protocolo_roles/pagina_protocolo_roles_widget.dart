@@ -128,7 +128,9 @@ class _PaginaProtocoloRolesWidgetState extends State<PaginaProtocoloRolesWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 2.0, 16.0, 0.0),
                         child: Text(
-                          'Roles y Responsabilidades en una Emergencia',
+                          FFLocalizations.of(context).getText(
+                            'ar2c4bw9' /* Roles y Responsabilidades en u... */,
+                          ),
                           textAlign: TextAlign.center,
                           style: FlutterFlowTheme.of(context)
                               .displaySmall
@@ -152,7 +154,9 @@ class _PaginaProtocoloRolesWidgetState extends State<PaginaProtocoloRolesWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         child: Text(
-                          'En una situación de emergencia, cada persona presente tiene un rol, ya sea de forma activa o pasiva. Entender estas responsabilidades es clave para garantizar una respuesta coordinada y efectiva.\n\nEl protocolo de la Cruz Roja establece roles claros para el primer interviniente, el personal de emergencia y los testigos.\n\nEl Primer Interviniente (Tú)\nTu rol es crucial, ya que eres la primera persona en actuar y la más importante en los minutos iniciales. Tus responsabilidades son:\n\nP.A.S.O. (Proteger, Avisar, Socorrer): Este es tu principal deber. Siguiendo el protocolo, debes asegurar la escena, alertar a los servicios de emergencia y brindar los primeros auxilios básicos de forma inmediata.\n\nEvaluar la situación: Tu responsabilidad es realizar una evaluación inicial para identificar los peligros y el estado de la o las víctimas.\n\nComunicar con claridad: Debes ser los \"ojos y oídos\" de los servicios de emergencia. Tu comunicación clara y precisa al operador es vital para que la ayuda llegue con la información correcta.\n\nNo exceder tus límites: Solo debes realizar las maniobras para las que estás capacitado. No intentes realizar procedimientos complejos que puedan poner en riesgo la vida de la víctima o la tuya.\n\nServicios de Emergencia (Paramédicos, Bomberos, etc.)\nEllos son los profesionales capacitados para manejar la situación. Cuando llegan a la escena, su rol es tomar el control.\n\nTomar el mando: Asumirán la gestión de la escena y las decisiones sobre la atención médica de la víctima.\n\nProveer atención avanzada: Su responsabilidad es brindar cuidados médicos avanzados y estabilizar a la persona para su traslado.\n\nCoordinar el rescate: En caso de ser necesario, coordinan las labores de rescate con otros equipos.\n\nOtros Testigos o Espectadores\nEl rol de las personas que no están capacitadas es seguir instrucciones y no interferir.\n\nSeguir instrucciones: Deben obedecer las indicaciones del primer interviniente o del personal de emergencia.\n\nNo obstaculizar: Es crucial que no se interpongan en el trabajo del personal de rescate. No deben acercarse a la víctima sin ser autorizados.\n\nAyudar con tareas sencillas: Pueden ayudar con tareas simples si se les pide, como sostener una linterna, buscar un botiquín o dirigir a la ayuda.\n\nAl entender y respetar estos roles, cada persona contribuye a un rescate más eficiente y seguro.',
+                          FFLocalizations.of(context).getText(
+                            'i1fv5sjp' /* En una situación de emergencia... */,
+                          ),
                           style:
                               FlutterFlowTheme.of(context).labelMedium.override(
                                     font: GoogleFonts.inter(
